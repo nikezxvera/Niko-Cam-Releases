@@ -7,6 +7,27 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.1.5] - 2026-12-07
+
+Pitch black, high contrast, and a quieter Settings.
+
+### Changed
+- **High-contrast pitch black everywhere.** Text is pure white, secondary text is much lighter (12:1 on black, up from 8:1), panels and glass are pure black, and card outlines are stronger. Settings cards no longer have a grey tint, only a clear outline. Only colours changed: the camera, photos and video work exactly as before.
+- **A quieter Settings page** (Rangefinder interface). The top level now lists Camera, Stamp, Location and the interface switches, then Help and app, then Advanced (folded). A new **Camera** page holds Capture (merge frames, natural skin, close-up, keep my look, zoom enhance), Safety (dark-scene guard, sensor health) and Viewfinder (brightness control, look strip, live swatches, processing indicator, looks engine). Every setting is still there with the same value.
+- The classic interface's Settings keep their layout; they get the brighter colours only.
+
+### What to check
+- Open Settings: three blocks, Advanced folded. Camera opens a page with three groups. Back from Dark-scene guard and Sensor health returns to Camera.
+- Flip a few switches, close and reopen the app: they are kept, and Off still reads clearly (the word and the outlined switch).
+- Daylight and night: text on the viewfinder, the look panel, the brightness control and the top and bottom bars all read clearly, and nothing is cut off.
+- Largest font size: Settings rows wrap and stay readable.
+- Take a photo, a night photo and a video: they look the same as before.
+- Settings > Advanced > Rangefinder interface off: the classic Settings still open and are usable. Check the look-info popup and the video player popup have a visible edge.
+
+### Known issues
+- On the classic interface a few pop-ups (look info, video player) are pure black with no outline of their own, so over a dark scene their edge is soft.
+- The collapsed or open state of Advanced is not remembered between visits.
+
 ## [3.1.4] - 2026-12-07
 
 Six hand-picked stamp layouts and a slicker Stamp settings page.
