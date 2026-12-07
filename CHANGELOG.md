@@ -7,6 +7,30 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.1.4] - 2026-12-07
+
+Six hand-picked stamp layouts and a slicker Stamp settings page.
+
+### Changed
+- **New stamp layouts, picked by you:** White frame, AMOLED bar, Data block, Film strip, Palette frame and Viewfinder HUD. They replace the 3.1.3 six and all draw the real app logo.
+- **Everyone starts on the Viewfinder HUD.** A phone that had an older layout saved now shows the nearest new one (for example Film rebate becomes Film strip, Gallery mat becomes White frame). Pick another in Settings > Stamp.
+- **A new Stamp page in the Rangefinder look.** Flat rows, a live preview, one thumbnail per layout and soft fades as the page opens. Shot details, date, place, signature and the logo toggle all update the preview straight away.
+
+### What to check
+- Settings > Stamp: turn the stamp on. The preview redraws after each tap and the six thumbnails show the layouts with the chosen one outlined.
+- Take one photo in each layout. Nothing is cut off, text is readable, and the Logo switch changes the stamp.
+- Take an Ultra HDR photo with each framed layout (White frame, AMOLED bar, Data block, Film strip, Palette frame) and open it in the stock gallery and ours: the bar or border stays flat and the picture keeps its look.
+- Dark frame (White frame only), Date and time, How it was made, Rough place and a long signature: long text shrinks instead of running into the name.
+- A Night photo (DEEP NIGHT tag), a selfie and a panorama with the stamp on: each saves once.
+- If you had Gallery mat, Niko line or Film rebate saved, the page names the nearest new layout.
+- Largest font size: rows stay readable, and TalkBack says whether each layout is selected.
+
+### Known issues
+- The Position and Style controls are gone from the Stamp page; no layout uses them now.
+- At the largest font size the "Viewfinder HUD" label may be cut off.
+- The Viewfinder HUD, Palette frame hairline and Film strip edge sit on the plain picture, so in some HDR galleries a very bright highlight under them may look slightly lifted.
+- Layout drawing is checked by eye on the phone; the automated tests cover the layout list and mapping only.
+
 ## [3.1.3] - 2026-12-04
 
 New stamp layouts and a slimmer brightness control.
