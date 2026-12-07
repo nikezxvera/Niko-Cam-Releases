@@ -7,29 +7,45 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.1.6] - 2026-12-07
+
+A new About page.
+
+### Changed
+- **A new About page** (Rangefinder interface). A quiet list: your name and version at the top, then Updates (check, download and install, and a Check at launch switch), Get in touch (Telegram), Log catcher (share the log or the full log) and The app (How it's made, Vibe coding with Claude Code, Credits and licences). Rows are big and easy to hit. Only the screen changed: the camera, photos and video work exactly as before.
+- The classic interface keeps its old About page.
+
+### What to check
+- Settings > About: the header, then Updates, Get in touch, Log catcher and The app, all easy to read and hit.
+- Tap Check for updates and watch the line change; flip Check at launch, leave and reopen About: it is kept.
+- Telegram, Share the log and Share the full log all open.
+- Open How it's made, Vibe coding and Credits; back from Credits returns to About, not out of Settings.
+- Largest font size: About rows wrap and stay readable.
+- Settings > Advanced > Rangefinder interface off: the old About page still opens.
+
+### Known issues
+- The Credits page still has the old look.
+
 ## [3.1.5] - 2026-12-07
 
-Pitch black, high contrast, a quieter Settings and a new About page.
+Pitch black, high contrast, and a quieter Settings.
 
 ### Changed
 - **High-contrast pitch black everywhere.** Text is pure white, secondary text is much lighter (12:1 on black, up from 8:1), panels and glass are pure black, and card outlines are stronger. Settings cards no longer have a grey tint, only a clear outline. Only colours changed: the camera, photos and video work exactly as before.
 - **A quieter Settings page** (Rangefinder interface). The top level now lists Camera, Stamp, Location and the interface switches, then Help and app, then Advanced (folded). A new **Camera** page holds Capture (merge frames, natural skin, close-up, keep my look, zoom enhance), Safety (dark-scene guard, sensor health) and Viewfinder (brightness control, look strip, live swatches, processing indicator, looks engine). Every setting is still there with the same value.
-- **A new About page** (Rangefinder interface). A quiet list: your name and version at the top, then Updates (check, download and install, and a Check at launch switch), Get in touch (Telegram), Log catcher (share the log or the full log) and The app (How it's made, Vibe coding with Claude Code, Credits and licences). Rows are big and easy to hit.
-- The classic interface's Settings and About keep their layout; they get the brighter colours only.
+- The classic interface's Settings keep their layout; they get the brighter colours only.
 
 ### What to check
 - Open Settings: three blocks, Advanced folded. Camera opens a page with three groups. Back from Dark-scene guard and Sensor health returns to Camera.
 - Flip a few switches, close and reopen the app: they are kept, and Off still reads clearly (the word and the outlined switch).
 - Daylight and night: text on the viewfinder, the look panel, the brightness control and the top and bottom bars all read clearly, and nothing is cut off.
-- Largest font size: Settings and About rows wrap and stay readable.
-- Settings > About: the header, then Updates, Get in touch, Log catcher and The app. Tap Check for updates and watch the line change; flip Check at launch and reopen About to see it kept; Telegram and both Share the log rows open. Open How it's made, Vibe coding and Credits; back from Credits returns to About.
+- Largest font size: Settings rows wrap and stay readable.
 - Take a photo, a night photo and a video: they look the same as before.
 - Settings > Advanced > Rangefinder interface off: the classic Settings still open and are usable. Check the look-info popup and the video player popup have a visible edge.
 
 ### Known issues
 - On the classic interface a few pop-ups (look info, video player) are pure black with no outline of their own, so over a dark scene their edge is soft.
 - The collapsed or open state of Advanced is not remembered between visits.
-- The Credits page still has the old look.
 
 ## [3.1.4] - 2026-12-07
 
