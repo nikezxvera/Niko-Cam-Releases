@@ -209,7 +209,7 @@ jobs:
           name: niko-cam-release-apk
           path: src/app/build/outputs/apk/release/app-release.apk
           if-no-files-found: error
-          retention-days: 3
+          retention-days: 1
 
       # A dry run never publishes, so a missing changelog section is only a warning here; a real publish fails below.
       - name: Check the changelog has this version (dry run)
