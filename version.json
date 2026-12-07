@@ -1,0 +1,7 @@
+{
+  "versionCode": 90,
+  "versionName": "3.1.5",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "68a2e212ee29e5261e8b728c68d9aa232d7b38f08800769493e7dd8ce0bd0078",
+  "notes": "3.1.5: pitch-black high-contrast UI, quieter Settings with a Camera page"
+}
