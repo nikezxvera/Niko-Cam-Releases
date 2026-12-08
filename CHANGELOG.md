@@ -7,6 +7,34 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.1.9] - 2026-12-09
+
+A clearer looks panel, roomier mode names, a clearer watermark and a smoother viewfinder.
+
+### Changed
+- **Looks panel, one row:** five tabs (Mine, Colour, Slide, Cinema, B&W) over one strip of bigger swatches. Every look name shows in full on two lines. The swatches now take on each look's contrast and tints, and the picture above stays almost fully visible while you choose.
+- **Mode names** scroll in a roomy row (16 px): swipe or tap, and the chosen mode centres with a small yellow dot.
+- **The new screen only:** the Camera screen (Simple and Classic) and Polished camera screen rows are gone from Settings, and a phone left on an old screen returns to the Rangefinder on first launch. The old code stays inside the app for now and is removed in 3.2.
+- **Watermark text is clearer:** about 30% larger and brighter in the three frame styles, camera and exposure on the left, author and date on the right. The photo itself is unchanged.
+- **Smooth viewfinder (new switch in Settings > Advanced, on):** the photo viewfinder can run up to 60 frames a second when the light allows, to cut the lag when panning. Dim-light exposure is unchanged. Switch it off if the viewfinder looks darker or noisier.
+- **Screen stays on for a minute:** the camera screen stays awake until a minute after your last touch, then your phone's normal dimming takes over. It stays on while recording, in a time-lapse and while a shot is processed.
+- Photo processing, HDR, RAW and video are unchanged, with or without a look.
+
+### What to check
+- Pan across a scene in daylight with Smooth viewfinder on, then off in Settings > Advanced: smoother with it on.
+- In a dim room, compare the viewfinder brightness and noise with the switch on and off: they should look the same. Take one photo with each and compare.
+- Open the look panel: five tabs, full names, swatches that differ from each other, and the picture still visible. Tap a few looks and check the viewfinder changes at once.
+- Check the watermark in the three frame styles on a portrait, a landscape and a square photo: text larger, nothing cut off.
+- Swipe through the mode names, including Time-lapse, at your normal and a large text size.
+- Leave the camera untouched for 50 seconds (still on), then for over a minute (it dims). Start a video: the screen stays on.
+- Open Settings: there is no Camera screen or Polished camera screen row.
+
+### Known issues
+- The Pro readout bar, the thinner brightness ruler and a Shadows tool from the design are still not built.
+- There is no brightness control while recording video.
+- Some phones may run the viewfinder differently at 60 frames a second. The Smooth viewfinder switch is the way out.
+- The watermark frame band is taller than in 3.1.8 because the text is larger.
+
 ## [3.1.8] - 2026-12-08
 
 Pitch-black screens, a quieter brightness control and a cleaner looks panel.
