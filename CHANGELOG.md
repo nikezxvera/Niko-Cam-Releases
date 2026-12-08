@@ -7,6 +7,34 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.1.8] - 2026-12-08
+
+Pitch-black screens, a quieter brightness control and a cleaner looks panel.
+
+### Changed
+- **Pitch black:** Settings, Photo settings, the Pro tab and the Pro tools are now true black with thin lines, and the boxed icons are gone. The chosen item shows a yellow icon and word with a thin underline.
+- **Brightness is one small dot** at the top right. Touch it for a slim line, drag, and a reset arrow shows only when the value is not 0. The big sun chip and the "Live" histogram cue are gone.
+- **Pro view:** a tool strip (Modes, Reset, Brightness, White balance, Focus, Shutter, ISO) and a one-line white balance panel with an Auto pill and a labelled track (2800 to 7500).
+- **The seven mode words** fit whole on one line.
+- **Looks panel:** a "Mine" row (The Big Screen, The Last Light, The Late Scene, your last three looks, starred looks, imported LUTs), then four tabs with five looks each. Strength is a small dot on the right edge. Looks you do not see in the tabs still work and still show if one is active.
+- **Three new Slide looks:** The Red Dot, The Yellow Box and The Green Label.
+- Photo processing is unchanged, with or without a look. HDR, RAW and video are untouched.
+
+### What to check
+- Take a photo with no look and compare it with 3.1.7: brightness and colour should look the same.
+- Open the look panel: four tabs of five, Mine first, star a look, close and reopen the app, the star stays.
+- Try the three new looks and check the photo is not darker than the viewfinder.
+- Drag the Strength dot on the right edge: the value changes and the line closes by itself.
+- Use the brightness dot, then the reset arrow. Tap the picture to focus: no sun chip appears.
+- Open Settings, Photo settings and Pro: pitch black, no boxed icons. Open white balance in Pro and tap a Kelvin stop.
+- Switch Settings > Advanced > Polished camera screen off: the old screens come back.
+
+### Known issues
+- There is no brightness control while recording video in the polished screen.
+- In Pro, the only way out is the Modes tool, which goes back to Photo.
+- The Pro readout bar and the thinner brightness ruler from the mock are not built yet, and there is no Shadows tool.
+- The old Classic and ui3 look lists also show the three new looks.
+
 ## [3.1.7] - 2026-12-08
 
 A calmer, clearer camera screen with motion on every tap.
