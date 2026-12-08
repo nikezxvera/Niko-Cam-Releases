@@ -7,6 +7,33 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.1.7] - 2026-12-08
+
+A calmer, clearer camera screen with motion on every tap.
+
+### Changed
+- **The lens row stays on screen** in every mode (Photo, Video, Pro, Night, Slow-mo). It is a slim pill with a solid yellow selected stop that slides to the stop you tap. The back camera shows its real stops up to 5x; the selfie camera shows up to three (ultra wide, 1x, cropped 2x). Tapping the picture to focus no longer reopens it.
+- **The mode words** use a filled pill that slides to the mode you pick, and "Slow-mo" is written in full instead of being cut off. The Look and HDR line is larger and sits right above the shutter.
+- **One Photo settings sheet** replaces the Controls drawer and the Shooting sheet, with General and Pro tabs. Every setting shows its name, its current value and big buttons with an icon and a word (Flash None, Auto, On; Timer; Ratio; Grid and more). Nothing was removed.
+- **A new Settings page:** grouped cards with clear icons, larger text and switches that show a check mark when on. The two interface switches are now one "Camera screen" line (Rangefinder, Simple or Classic). Settings slides in over the camera.
+- **Every tap has motion:** buttons press in, the lens and mode pills slide, panels rise and settle, rows reveal one after another. With Reduce motion on your phone, all of it jumps instead.
+- **Brightness cue (new):** a small histogram at the top of the picture. Before a shot it says Live. After a shot it shows how far the finished photo landed from the viewfinder (for example -0.3 EV) for a few seconds.
+- A new Settings > Advanced switch, Polished camera screen, turns the above on or off (on by default).
+
+### What to check
+- Tap each lens stop in Photo, Video, Pro and Night: the pill slides and the picture zooms. Flip to the selfie camera: at most three stops. Pinch to about 2.4x: the pill follows.
+- Swipe or tap through the modes: the pill slides, and "Slow-mo" is fully readable.
+- Open Photo settings from the grip bar at the top. Check Flash, Timer, Ratio, Grid, then the Pro tab (RAW, Ultra HDR, Level, Zebra). A tap outside, the close button or Back closes it.
+- Open Settings with a panel open: the panel closes and Settings slides in. About and Stamp still open.
+- Take a photo with a strong look on: the top cue says Live, then shows a figure for about four seconds, and the preview does not flicker. Try video and a burst, and watch the shutter for stutter.
+- Turn Reduce motion on in the phone settings: lens, modes and panels change instantly.
+
+### Known issues
+- The Lens selection row in the Pro tab is greyed out (use the lens row under the picture).
+- A 10x stop is hidden in the lens row; pinch to reach it.
+- The cue shows no prediction before the shot, by design.
+- Switching Camera screen to Simple or Classic is untested on the phone.
+
 ## [3.1.6] - 2026-12-07
 
 A new About page.
