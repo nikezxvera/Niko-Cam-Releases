@@ -7,6 +7,38 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.2.0] - 2026-12-09
+
+A live look strip, a brightness dot that follows your touch, new Pro tools, and the old screens are gone.
+
+### Added
+- **Live look strip:** tap Look and one row of tall frame tiles opens under the viewfinder. Every tile is the live camera with its look on it, drawn on the phone's graphics chip, so the row moves as smoothly as the viewfinder. The viewfinder stays full size; a small card over the picture shows the look's full name, its feel and the strength. Swipe the picture to step through looks. The Slide tab is now called NcineLook.
+- **Brightness dot that follows your touch:** tap the picture and the dot sits beside the focus ring. Drag it anywhere, tap it to open the ruler, double tap to reset. It also works while filming (not in slow motion).
+- **Pro readout bar:** lens, focus, white balance, shutter and ISO in one pitch-black bar at the top in Pro. Tap an item to open its tool.
+- **Thinner Pro brightness ruler** and a **Shadows tool** in the Pro tool strip (same shadows value the tone sliders already used).
+
+### Changed
+- **The old Simple and Classic screens are removed.** The Rangefinder is the only screen. Old saved choices still load and open the Rangefinder.
+- **Safer startup:** if the app fails to start twice in a row, the third start turns off the live tiles and the touch-following dot for that start and shows the Rangefinder.
+- The camera now opens one extra tiny preview-only stream in Photo mode for the live tiles. If a phone refuses it, the app quietly goes on without it and the strip shows the older still swatches.
+- Photo processing, HDR, RAW and video are unchanged, with or without a look.
+
+### What to check
+- Open the look strip on the back and the front camera: tiles move with the viewfinder, upright, and mirrored on the front camera.
+- Take photos with RAW and Ultra HDR on and off while the strip is open: brightness matches the viewfinder and nothing falls back to a plain JPEG.
+- Switch lenses (front/back, 0.5x/1x) several times with the strip open, then go to Video and back to Photo and Night. Press Home and come back. No freeze, black preview or camera error.
+- Film 1080p30 and 4K60 and drag the brightness dot while recording: the clip's brightness changes and the frame rate does not stutter. In slow motion the dot is hidden.
+- Tap to focus: the dot lands beside the tap and can be parked by dragging.
+- In Pro: the top bar (lens, focus, WB, shutter, ISO), the thinner ruler, the Shadows tool and Reset.
+- Update from an old install that was set to Simple or Classic: it opens on the Rangefinder.
+- After five minutes in Photo with the strip closed, check the phone's warmth and battery. Check Settings and the Pro bar at a large font size.
+
+### Known issues
+- The extra preview stream is on for the whole Photo session, even with the strip closed. A phone that accepts it but handles it poorly (lower preview rate, more heat) is not caught by the automatic fallback.
+- Live tiles do not draw grain, the ultra-wide edge correction or the close-up crop, and they are not used with the Looks v2 engine (the older still swatches show there).
+- Double tap to reset the brightness dot makes a single tap wait about 0.3 seconds.
+- A slow-motion clip has no brightness control.
+
 ## [3.1.9] - 2026-12-09
 
 A clearer looks panel, roomier mode names, a clearer watermark and a smoother viewfinder.
