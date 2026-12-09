@@ -7,6 +7,31 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.3.0] - 2026-12-09
+
+Looks you swipe, live on the picture, and a Pro mode with one row of tools.
+
+### Changed
+- **Looks swipe on the picture.** The row of look tiles is gone, and with it the lag. The viewfinder is the preview: swipe it left or right and the next look appears inside a soft band of warm light that follows your finger. Let go past a quarter of the way, or flick, and it stays; let go earlier and it springs back. Under the picture there are only the section names (Mine, Colour, NcineLook, Cinema, B&W): tap one to jump to its first look. The two arrows are still there as a tap path. The extra live-tile preview stream is no longer opened.
+- **Pro mode is simpler.** One row of six tiles (ISO, Shutter, EV, White balance, Focus, Shadows) shows each value and opens its tool. The top bar, the readout row and the eight-button strip that repeated the same numbers are gone. On narrower phones the tiles sit in two rows of three. The mode words are back under the shutter.
+- **Tap anywhere to close a Pro tool.** A tap on the picture closes the open ruler (Shadows too) and only closes it: no focus, no photo.
+- Two new switches in Settings > Advanced bring the old screens back: "Swipe looks on the picture" and "Simple Pro tools". Photo processing, HDR, RAW and video are unchanged.
+
+### What to check
+- Look screen: only section names under the picture, no tile row, smooth picture.
+- Swipe left and right: a warm band follows the finger and the old look fades behind it. Release past a quarter or flick: it stays. Release early: it springs back.
+- Press the shutter in the middle of a swipe: the photo has the look you were heading to and nothing hangs.
+- Front camera, rotation, and reduced motion on (the look should change at once, no band).
+- Pro: six tiles with live values, each opens its tool; tap the picture to close it. The shutter, the tiles and dragging the ruler still work.
+- Settings > Advanced: turn both new switches off and check the 3.2.0 screens return.
+- Largest text size and TalkBack on the new screens; compare tile text on a narrow phone.
+
+### Known issues
+- Turning "Swipe looks on the picture" on or off fully applies the next time the camera restarts.
+- "Simple Pro tools" only applies with the polished camera screen on.
+- With reduced motion the look changes at once, with no light sweep.
+- On a very hot phone the sweep shows only the band, not the old look.
+
 ## [3.2.0] - 2026-12-09
 
 A live look strip, a brightness dot that follows your touch, new Pro tools, and the old screens are gone.
