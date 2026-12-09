@@ -7,6 +7,28 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.3.1] - 2026-12-09
+
+The look swipe now works on the viewfinder, and the update download is about half the size.
+
+### Fixed
+- **Swiping the picture changes the look.** In 3.3.0 the viewfinder's own zoom handling took the drag first, so only the arrows and section names worked. Now one finger sliding left or right changes the look with the light sweep, anywhere on the picture. Two fingers pinch to zoom as before. Tapping to focus, holding to lock focus and the vertical swipes are unchanged. If a second finger lands in the middle of a sweep, the look springs back to the one you had.
+
+### Changed
+- **Smaller update.** The app file no longer carries code for emulator-only chip types (x86 and x86_64), so the download shrinks from about 86 MB to roughly half. Phones (arm64 and the older 32-bit ARM) are not affected. The app will not install on x86 tablets, Chromebooks or x86 emulators.
+
+### What to check
+- Look screen: slide one finger left and right on the picture. The look changes, the warm band follows the finger, and it starts smoothly with no jump. Release early to see it spring back.
+- Pinch with two fingers on the Look screen: it zooms. Slide with one finger, then add a second: the look springs back.
+- Tap to focus, hold to lock focus, swipe up and down for the drawer, and swipe on the mode words: all still work.
+- Settings or the update card: the new update downloads noticeably faster than 3.3.0 and installs normally.
+
+### Known issues
+- If you start a sideways slide and then add a second finger, the look springs back but that pinch does not zoom; lift both fingers and pinch again.
+- Turning "Swipe looks on the picture" on or off fully applies the next time the camera restarts.
+- "Simple Pro tools" only applies with the polished camera screen on.
+- On a very hot phone the sweep shows only the band, not the old look.
+
 ## [3.3.0] - 2026-12-09
 
 Looks you swipe, live on the picture, and a Pro mode with one row of tools.
