@@ -7,6 +7,36 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.4.0] - 2026-12-11
+
+Flash photos that come out lit, a hold-to-adjust brightness control that no longer fights the Looks swipe, safer saving, and more stock-like highlights.
+
+### Fixed
+- **Flash photos.** The viewfinder and the flash pre-flash now run at the same frame rate as the photo, so the shot keeps the exposure the pre-flash found. Before, a flash photo could come out almost black or very grainy. The flash photo is also no longer pulled toward the unlit viewfinder, and Auto flash only counts as flash when it will really fire.
+- **Never lose a shot.** A failed save now says so instead of staying silent, free space is checked before a photo is overwritten, flipping the camera or changing mode in the middle of a shot waits, closing the camera ends a burst at once, and a lost frame in a bracket no longer loses the photo.
+- **Highlights.** Bright lamps and clouds in Burst HDR keep a rolled-off face instead of a flat white disc. A big white area no longer gets a darker rim, and close-ups at 0.5x match the viewfinder brightness.
+- **Ultra HDR.** A photo whose highlights were reshaped is saved as a plain JPEG, so no gallery shows a wrong boost.
+- **Camera and metering.** Night keeps its boost for stills, tap-to-focus regions are cleared when they should be, the front camera tap follows the mirror setting, Night turns the torch off, Deep Night follows the chosen ratio, panorama works right to left, the photo's time is the time of the shutter press, and slow shutters read like 0.5".
+- **Gallery, editor and viewer.** Back from the editor lands on the edited photo, thumbnails refresh after an edit, edited copies keep date, ISO and place, a photo still being finished switches to the finished picture, videos resume after the app goes to the background, and error messages use plain sentences.
+- **Interface.** Flip and mode changes dim during a capture, the volume key does nothing behind Settings, the lens name matches the lens in use, and the Pro strip fits narrow screens.
+
+### Changed
+- **Hold for brightness.** Press and hold the picture, then slide up or down to change brightness from -3 to +3. A quick swipe up still opens Looks, a swipe down still opens the drawer. The hold locks focus; tap the picture to unlock.
+- **Timer and flash reminder.** A small word at the top shows when a timer or flash is set.
+- Photo file names end with milliseconds so two shots in one second never clash.
+
+### Known issues
+- Every fix has a hidden switch and starts on; none has a Settings row yet.
+- The hold-for-brightness feel (timing and step size) and the flash fix are not yet judged on a phone.
+
+### What to check
+- Dark room, flash On, on both phones: the photo is lit and clean, not black or grainy.
+- Press and hold the picture and slide: the picture gets brighter and darker, then a normal photo matches the screen. Quick swipes still open Looks and the drawer.
+- A lamp or bright sky in Burst HDR next to your stock camera shot: lamp face keeps detail and the wall texture stays.
+- Take a photo and flip the camera straight away: nothing is lost.
+- Close-up at 0.5x and 2x zoom indoors: brightness matches the viewfinder.
+- Edit a photo, press Back, and check its details keep ISO and place.
+
 ## [3.3.2] - 2026-12-10
 
 A quieter look sweep, filters that read a little stronger, and double tap to zoom in the gallery.
