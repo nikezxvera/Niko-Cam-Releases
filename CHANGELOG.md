@@ -7,6 +7,27 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.3.2] - 2026-12-10
+
+A quieter look sweep, filters that read a little stronger, and double tap to zoom in the gallery.
+
+### Changed
+- **Aurora curtain sweep.** The bright vertical band is gone. When you swipe the picture the edge between the old and new look is soft and wavy, with faint teal, violet and rose ribbons and a few small stars behind it. It is deliberately quiet and fades the moment you let go.
+- **Filters read a little stronger.** Every colour filter look (Colour, NcineLook, Cinema and the rest) now draws about 15% stronger at the same slider position, in the viewfinder and in the saved photo. Black and white looks and imported LUT looks are unchanged.
+
+### Added
+- **Double tap to zoom in the gallery.** Double tap a photo to zoom in on the spot you tapped; double tap again to go back. Pinch and pan work as before, and the photo stays put while zoomed.
+
+### Known issues
+- A filter pulled to its strongest setting can clip a little more than before. If a look feels too strong, lower its slider.
+- The boost has no switch in Settings yet.
+
+### What to check
+- Swipe the picture across several looks: the sweep is faint, smooth and never a bright line. Try it with large text and a fast flick.
+- Take the same scene with Portra, Matte and The Late Scene: the photo should not look darker than the viewfinder, and clouds should keep their detail.
+- Take a Mono and a Sepia photo: pure grey or sepia, no colour cast, and the same as the viewfinder.
+- Gallery: double tap a photo to zoom into the tapped spot, double tap again to zoom out, pan while zoomed, and swipe to the next photo when not zoomed.
+
 ## [3.3.1] - 2026-12-09
 
 The look swipe now works on the viewfinder, and the update download is about half the size.
