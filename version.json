@@ -1,0 +1,7 @@
+{
+  "versionCode": 104,
+  "versionName": "3.6.0",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "b6c68a7ba871b70f6398271a60a9b78ccabfeca0cbbef1c5f620497c159de2c1",
+  "notes": "Zero shutter lag, finishing on the graphics chip, and skin, hair and sky handled apart."
+}
