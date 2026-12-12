@@ -1,0 +1,7 @@
+{
+  "versionCode": 100,
+  "versionName": "3.5.0",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "7dd010b21386342f0740eb8539c30faf27bcd93494f0c560599d22de3b16f1fd",
+  "notes": "A cleaner default look under every filter, brighter shadows and steadier highlights in Burst HDR, and far fewer switches in Settings."
+}
