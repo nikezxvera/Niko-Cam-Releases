@@ -18,6 +18,16 @@ Fixes for shadow lines in Burst HDR and for dim selfies on the front camera.
 
 All three run in the background (default on, no Settings rows).
 
+### What to check
+- Tiles or bricks with a sharp shadow line, in Burst HDR with no filter, next to your stock camera shot: no pale strip and no dark rim along the line.
+- A selfie in a dim room, handheld: less grain and smudging on the face than 3.5.0, and the face is not pushed much brighter than the room.
+- A selfie in a dim room with a bright window or lamp behind you: the face still comes out lifted.
+
+### Known issues
+- None of these fixes has been judged on a phone yet. Each has a hidden switch and starts on.
+- The bracket frames can still line up one tile off on a repeating pattern. The fix keeps such a frame out where it is near-white or near-black, which is where the band showed.
+- The 3.5.0 known issues still apply.
+
 ## [3.5.0] - 2026-12-12
 
 A cleaner default look under every filter, brighter shadows and steadier highlights in Burst HDR, and a Settings page with far fewer switches.
