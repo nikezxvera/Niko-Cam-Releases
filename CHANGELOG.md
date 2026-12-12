@@ -7,6 +7,28 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.5.2] - 2026-12-12
+
+Cleaner selfies in dim rooms, and no coloured fringe along dark edges.
+
+### Fixed
+- **Dim selfies.** The front camera took its photo at a shutter four times shorter than the viewfinder (1/120 s at ISO 1212 against 1/32 s at ISO about 450) and brightened it afterwards, which gave the painted look and blew out white clothes. Each frame now takes the viewfinder's own exposure, held to 1/30 s, and three frames are merged (four in very dim light).
+- **Coloured fringe along dark edges.** The local contrast pass worked on each colour channel apart, so dark hair against an orange wall got a tinted halo. It now lifts brightness only.
+- **3.5.1 notes corrected.** 3.5.1 merged dim selfies only from about ISO 800 in the viewfinder, so in an ordinary dim room it still took one frame. 3.5.2 merges in every room where the front low-light route runs.
+
+Both run in the background (default on, no Settings rows).
+
+### What to check
+- A handheld selfie in the same dim room as the 3.5.1 test: the face shows skin texture instead of smudges, the white shirt keeps its folds, and the photo is about as bright as the viewfinder.
+- The record for that selfie shows 3 frames and a shutter near 1/30 s.
+- A Burst HDR selfie against a coloured wall: no orange or other coloured outline around hair or face.
+- A quick selfie while moving: no double edges from the merge.
+
+### Known issues
+- None of these fixes has been judged on a phone yet. Each has a hidden switch and starts on.
+- A selfie now takes about three frames' time at up to 1/30 s each, so hold still a moment longer.
+- Processing still runs on the phone's main processor, not the GPU.
+
 ## [3.5.1] - 2026-12-12
 
 Fixes for shadow lines in Burst HDR and for dim selfies on the front camera.
