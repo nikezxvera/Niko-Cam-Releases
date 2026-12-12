@@ -7,6 +7,25 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.5.3] - 2026-12-12
+
+Natural hair and skin colour in dim merged photos.
+
+### Fixed
+- **Blue-tinted hair and orange skin in dim merged photos.** When several frames were merged, the camera's tone curve was put on each colour channel apart. In the darkest tones that curve bends steeply, so a dark colour drifted: dark hair went blue and skin went orange. The curve is now applied as one brightness change per pixel, so each colour keeps its hue. Greys and neutral tones come out the same as before. This covers the front and rear cameras.
+
+It runs in the background (default on, no Settings rows).
+
+### What to check
+- An indoor portrait or selfie in a dim room: dark hair stays brown or black, not blue, and skin is not pushed orange.
+- Hair in different light (window light, warm lamp, shade): the hair colour matches what you see.
+- A low-light shot of a grey or white wall: the same tone as 3.5.2, with no new colour cast.
+
+### Known issues
+- Not judged on a phone yet. It has a hidden switch and starts on.
+- Processing still runs on the phone's main processor, not the GPU.
+- Strong filters can still clip highlights and crush shadows (seen with Green Label), and Warm Memory's vignette darkens the corners of flash photos. A fix for both is next.
+
 ## [3.5.2] - 2026-12-12
 
 Cleaner selfies in dim rooms, and no coloured fringe along dark edges.
