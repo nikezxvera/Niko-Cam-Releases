@@ -7,6 +7,42 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.6.0] - 2026-12-13
+
+Faster shutter, finishing on the graphics chip, and skin, hair and sky handled apart. Also brings everything planned for 3.5.4.
+
+### Added
+- **Zero shutter lag.** When a shot's planned exposure matches the viewfinder, the camera uses the frame from the moment you pressed, not one taken after. The photo record shows the gap it saved.
+- **Finishing on the graphics chip.** Local contrast, sharpening and zoom sharpening now run on the GPU. Each step is first checked against the old result on a small crop; if it differs, that step stays on the main processor.
+- **Skin, hair and sky handled apart.** An on-phone model finds skin and hair, and sky is found from the top of the frame. Skin gets less contrast, sharpening and filter colour; hair keeps its own colour through the colour steps; sky gets less contrast and no sharpening.
+- **Flash selfies merge 3 or 4 frames** instead of one.
+- **Filter guard.** Strong looks no longer clip highlights or crush shadows, and a look's vignette eases off where the corners were already dark.
+
+### Changed
+- **HDR follows the scene.** The HDR strength settings are gone; the strength is picked for each scene automatically.
+- **Flash button.** Always shown and off each time the app opens. It is hidden in Macro and when close-up switches on.
+- **Fewer Settings rows.** Looks engine, Simple Pro tools and Swipe looks are always on, with no rows.
+
+### Removed
+- Panorama and Slow motion modes. Timelapse stays.
+
+All new processing runs in the background (default on, no Settings rows).
+
+### What to check
+- Press the shutter on something moving: the photo matches the moment you pressed.
+- A portrait in good light: skin looks smooth and natural, not crunchy, while hair and clothes stay sharp.
+- A filtered portrait (for example Green Label): skin keeps a natural tone and hair keeps its colour.
+- A landscape with sky: the sky is clean, with no halo or grain along the skyline.
+- Shot-to-save time compared with 3.5.3: it should be shorter.
+- A flash selfie in a dark room: sharper and cleaner than before.
+- Macro: no flash button. Reopen the app: flash is off.
+
+### Known issues
+- Not judged on a phone yet. Each new step has a hidden switch and starts on.
+- RAW frames are not merged into the photo yet; that waits for phone testing.
+- The app is about 30 MB bigger because of the skin and hair model.
+- Sky is found by brightness and colour, so a pale blue wall at the top of a frame can be taken for sky.
+
 ## [3.5.3] - 2026-12-12
 
 Natural hair and skin colour in dim merged photos.
