@@ -7,6 +7,30 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.5.0] - 2026-12-12
+
+A cleaner default look under every filter, brighter shadows and steadier highlights in Burst HDR, and a Settings page with far fewer switches.
+
+### Changed
+- **New default look.** Every photo now gets a gentle base look before any filter: shadows open up while blacks stay black, near-white detail is held, and colour is clean and a little restrained. Filters are graded on top of it. It is skipped in Night and for the front camera's low-light route.
+- **Shadow detail in Burst HDR.** Dark areas of bracketed photos are lifted as whole areas, so faces in shade and dark corners open up without halos along bright edges. It lifts less in noisy, high-ISO light.
+- **Steadier bracket merge.** The darker and brighter bracket frames are now shot with one fixed tone curve, so they line up with the main frame more exactly before they are merged. Photos where that curve is not available fall back to the old merge.
+- **Fewer switches in Settings.** Eleven fixes no longer have a Settings row and simply stay on: natural skin colour, zoom enhance, simple brightness, the look strip, live swatches, the processing indicator, highlight guard, and the three front low-light comparison switches. Highlight safe finish stays off. Photo intelligence lists skin colour, zoom detail and bright and dark areas as always on.
+
+### Known issues
+- Swipe looks, smooth viewfinder and simple Pro still have Settings rows, so Settings shows 8 switches, not 6.
+- The viewfinder does not show the new default look yet. Brightness matches, but the lifted shadows and colour only appear in the saved photo.
+- Nearly every photo is now finished in the app, so the processing indicator shows more often and the camera's own JPEG is replaced. Time and heat per shot are not yet checked on a phone.
+- None of these changes has been judged on a phone yet. Each has a hidden switch and starts on.
+
+### What to check
+- A backlit portrait in Burst HDR next to your stock camera shot: the face in shade opens up, the sky keeps its colour, no halo along the edge.
+- The same scene with a few filters: each filter still reads as itself on top of the new look.
+- A dim room at high ISO: shadows are not lifted into grain.
+- A lamp or bright window in Burst HDR: no ghost or colour shift where the bracket frames meet.
+- Take 10 quick photos in a row: each finishes in reasonable time and the phone does not get hot.
+- Open Settings: the removed rows are gone, and the camera behaves as before you updated.
+
 ## [3.4.0] - 2026-12-11
 
 Flash photos that come out lit, a hold-to-adjust brightness control that no longer fights the Looks swipe, safer saving, and more stock-like highlights.
