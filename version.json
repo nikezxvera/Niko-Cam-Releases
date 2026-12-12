@@ -1,0 +1,7 @@
+{
+  "versionCode": 101,
+  "versionName": "3.5.1",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "7d1898da0e11b2f6f6758fbcad3a4904777a1c7786b425cc9321a9acef4690c8",
+  "notes": "No band along shadow lines in Burst HDR, and cleaner selfies in dim light."
+}
