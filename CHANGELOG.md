@@ -7,6 +7,17 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.5.1] - 2026-12-12
+
+Fixes for shadow lines in Burst HDR and for dim selfies on the front camera.
+
+### Fixed
+- **No pale band along a shadow line in Burst HDR.** On a repeating pattern (tiles, bricks) the brighter extra frame could line up one tile off, and its sunlit side leaked into the shade. The blend now treats a near-white or near-black patch as a limit, so a misplaced frame sits out there.
+- **No dark rim along a shadow line in Burst HDR.** The shadow lift now lifts shade next to a bright edge like the rest of the shade.
+- **Cleaner selfies in dim light.** The face brightening only runs for a face that is dark against its own background, and adds at most 0.7 stops. Dim selfies now merge 3 or 4 frames even handheld, at the shutter speed the camera picks, instead of one noisy frame brightened afterwards.
+
+All three run in the background (default on, no Settings rows).
+
 ## [3.5.0] - 2026-12-12
 
 A cleaner default look under every filter, brighter shadows and steadier highlights in Burst HDR, and a Settings page with far fewer switches.
