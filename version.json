@@ -1,0 +1,7 @@
+{
+  "versionCode": 113,
+  "versionName": "4.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "85dcdff32fdedcf9b60d3d7167d0c2ce20ffe1d24604e6229fadaefc3d96567b",
+  "notes": "4.1.0: scene-adaptive HDR (long shadow frame, back camera) and clean dim-room selfies"
+}
