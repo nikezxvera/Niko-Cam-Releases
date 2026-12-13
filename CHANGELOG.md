@@ -7,6 +7,34 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [4.0.5] - 2026-12-13
+
+Photos go back to the 3.1 picture: real blacks, natural skin texture and hair detail, on the front and rear cameras.
+
+### Fixed
+- **Flat grey blobs in hair, beard and clothes.** Shadows are no longer lifted into a grey floor; dark areas keep real black and their shades, like 3.1.
+- **Smeared, watercolour skin on selfies.** Skin keeps its full detail and sharpening again, and the extra noise reduction from 4.0.4 is gone.
+- **Glow around edges and a flat, squashed look.** The local shadow lift, mid-tone hold and base look added after 3.1 are off.
+- **Dim selfies.** In a dim room the front camera again saves the camera's own photo, as 3.1 did, instead of a blend of four photos.
+- **Frame blending.** All frames are taken with the camera's own tone curve and planned exposures again (no late reference frame), as in 3.1.
+- **Ultra HDR.** Blended photos keep their HDR brightness again, still capped so the sky never glows past what the plain picture shows.
+
+### What to check
+- Front camera, bright room: skin looks natural, not smeared or plastic, and the face is about as bright as on the screen.
+- Front camera, dim room: the photo saves at once, the face is not darker than the screen, and the selfie faces the right way in other gallery apps too.
+- Front camera, dim room with screen flash: the screen lights up, the photo saves and the face is lit.
+- Back camera, bright sky with dark shadows, Burst HDR off and then on: clouds keep detail, shadows have detail and are not grey blobs, the shutter does not feel slow.
+- Back camera at 2x or more, and one shot with a Look on: sharp with no halos, and the Look's colour is as expected.
+- Ultra HDR on: open a sky photo in Google Photos and in our gallery; the sky must not glow far brighter than the plain picture.
+- Night / Deep Night, and RAW saving on: the shot finishes and both files appear.
+- Ten quick shots in a row on each camera: every one is in the gallery.
+- Settings > About: the app shows 4.0.5.
+
+### Known issues
+- The pictures are close to 3.1 but not identical: the Looks engine, the graphics-chip finish and some safety and flash fixes from later versions stay.
+- Going back to the 4.0.4 processing needs a new build (the restore has no Settings row).
+- On a blended shot with a dark frame, the HDR brightness map can sit slightly off the re-toned highlights, as it did in 3.1.
+
 ## [4.0.4] - 2026-12-13
 
 Cleaner selfies: shadows and skin stop turning blotchy, bright coloured lamps stay soft, and the face match finally runs on the front camera.
