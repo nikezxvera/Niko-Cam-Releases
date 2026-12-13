@@ -7,6 +7,32 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [4.0.4] - 2026-12-13
+
+Cleaner selfies: shadows and skin stop turning blotchy, bright coloured lamps stay soft, and the face match finally runs on the front camera.
+
+### Fixed
+- **Blotchy, waxy skin and crushed hair on selfies.** The shadow lift no longer pushes crushed, noisy dark pixels up into patches. Where the normal frame is crushed, the brighter frame now takes over smoothly, and the bright frame of a front selfie is a little brighter (+1.3 stops) so shadows have real detail to use.
+- **Less noise in selfie shadows.** The single dark and bright frames of a front selfie get the camera's high quality noise reduction.
+- **Hard, clipped patch around a bright coloured lamp.** The highlight check now looks at the brightest colour channel and the mask edges are feathered, so a cyan or orange lamp stays a soft glow instead of a flat disc with a speckled patch. White walls and clouds stay white.
+- **The face brightness match now runs on the front camera.** In 4.0.3 it never ran on this phone, because the front sensor is not 4:3.
+- **Colour shifts inside a burst.** The white balance the viewfinder settled on is kept for every frame of the burst.
+- **Block seams from frame alignment.** When more than 30% of tiles move, the whole picture uses one shift instead, and neighbouring tile shifts are smoothed.
+
+### What to check
+- Take a selfie indoors with a coloured lamp in view: the skin should look smooth, not waxy or blocky, the hair should keep detail, and the lamp should be a soft glow.
+- Take a selfie in a dim room: it should look as bright as the viewfinder, with clean shadows and no new grain step.
+- Take a selfie against a window or bright clouds: the clouds keep their detail and the whites stay neutral, not bluish.
+- Take a rear shot of a scene with moving leaves or people: no ghosting or seam lines.
+- Open an Ultra HDR shot in your gallery app: no halo, no sudden brightness jump.
+- Settings > About: the app shows 4.0.4.
+
+### Known issues
+- These fixes are tuned from numbers and test pictures, not yet judged on a phone, so the limits may need a nudge.
+- In very dim rooms the shadow lift is gentler, so a selfie can come out a touch darker than the viewfinder.
+- The high quality noise reduction for dark and bright frames runs only on the front camera below 2x zoom; rear fusion shots are unchanged.
+- The cyan flare some selfies show next to a lamp is a reflection inside the lens, which no software step removes.
+
 ## [4.0.3] - 2026-12-13
 
 Selfies get the viewfinder's exposure and a face that is not left dark, and the frame merge gets cleaner colour in the shadows.
