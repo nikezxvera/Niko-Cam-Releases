@@ -7,6 +7,26 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [4.0.1] - 2026-12-13
+
+Photos look like the viewfinder again: the soft background behind people is gone, and dim selfies are merged from several frames like every other shot.
+
+### Fixed
+- **No more cut-out look on selfies.** The soft background effect could leave hair edges looking cut out and the background smeared. It is removed, so the person and the background are left exactly as the camera saw them.
+- **Dim selfies are merged.** In low light, selfies took one single frame. They now go through the same frame merge as every other photo, so shadows and faces are cleaner.
+
+### Removed
+- **Soft background behind people** (added in 4.0.0) and the hidden "Front low-light route" switch.
+
+### What to check
+- Take a selfie indoors in the evening: it should match the viewfinder brightness, with a clean face and no cut-out hair edge. Compare the noise with a 4.0.0 selfie.
+- Take a bright selfie and a rear shot in daylight: same look as before, and the selfie is not flipped the wrong way.
+- Open an Ultra HDR photo of a person in your gallery app: no halo, and the background is sharp, not blurred.
+- Settings > Advanced: no "Front low-light route" row, and the app shows 4.0.1.
+
+### Known issues
+- The extra face brightening for very dark selfies (a 4.0.0 feature) no longer runs; dim faces rely on the frame merge instead.
+
 ## [4.0.0] - 2026-12-13
 
 A new app ID, photos built from the sensor's RAW data, a soft background behind people, and the retuned looks.
