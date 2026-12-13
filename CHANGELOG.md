@@ -7,21 +7,28 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
-## [4.0.6] - 2026-12-13
+## [4.1.0] - 2026-12-13
 
-Dim-room selfies get clean skin again: the front camera shoots at the screen's own exposure and blends up to six photos.
+Cleaner shadows on the back camera and clean dim-room selfies: the camera now takes a real longer exposure for the shadows instead of brightening them afterwards.
+
+### New
+- **Scene-adaptive HDR (back camera).** When a scene has deep shadows, the bright photo of the HDR blend becomes a longer exposure (up to 1/15 s in hand, longer on a tripod). It is used only in the shadows, never on bright lights or moving things, so dark areas come out cleaner with less grain, while blacks stay as deep as the viewfinder shows and the photo keeps the viewfinder's brightness. Bright, even scenes are unchanged.
 
 ### Fixed
-- **Smeared, streaky skin in dim-room selfies.** 4.0.5 let the camera pick a shorter shutter at twice the screen's gain, then cleaned the noise hard. Each photo now takes the same exposure the screen shows (about 1/15 s) with light processing, and up to six of them are blended, so dark areas keep their shades instead of going pure black.
+- **Smeared, streaky skin in dim-room selfies.** 4.0.5 let the camera pick a shorter shutter at twice the screen's gain and then cleaned the noise hard. Each photo now takes the exposure the screen shows (about 1/15 s) with light processing, and up to six are blended, so dark areas keep their shades instead of going pure black. A face is only brightened when it is darker than the room behind it.
 
 ### What to check
-- Front camera, dim room: the face is about as bright as on the screen, skin shows real texture with no smear or vertical streaks, and the beard and hair keep their detail.
-- Hold the phone still for the shot: it takes a little longer (up to six photos at about 1/15 s); the photo is sharp and saves.
-- Front camera, bright room and back camera: pictures look the same as 4.0.5.
-- Settings > About: the app shows 4.0.6.
+- Back camera, dim room, handheld, next to the stock camera at 100% zoom: shadows are as deep (not grey) and cleaner, with no fringe or glow around lamps and no blur.
+- Back camera, the same room with the phone resting on something steady: the shadows are cleaner still and the shot is sharp.
+- Back camera, bright daylight and the sky: looks the same as 4.0.5.
+- Front camera, dim room: the face is about as bright as on the screen, the skin shows real texture with no smear or vertical streaks, and the beard and hair keep their detail. Hold still for about half a second.
+- Front camera, bright room: looks the same as 4.0.5.
+- Ten quick shots in a row on each camera: every one is in the gallery.
+- Settings > About: the app shows 4.1.0.
 
 ### Known issues
-- Screen flash still sets its photos from the reading taken before the screen lights up, so the extra light does not yet lower the noise. A fix is planned.
+- Screen flash still sets its photos from the reading taken before the screen lights up, so the extra light does not yet lower the noise.
+- The longer shadow frame is on the back camera only. The early dark frames that stock cameras keep from before the press are planned for later.
 - The pictures are close to 3.1 but not identical, as in 4.0.5.
 
 ## [4.0.5] - 2026-12-13
