@@ -1,0 +1,7 @@
+{
+  "versionCode": 108,
+  "versionName": "4.0.2",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "ab5ebda43084f83901f06aea2daa4c9fd1c2f12f43db00adf02ad170370a4866",
+  "notes": "Saved photos now match the viewfinder's brightness, and crushed black patches in shadows are lifted a little."
+}
