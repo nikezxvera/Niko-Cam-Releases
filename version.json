@@ -1,0 +1,7 @@
+{
+  "versionCode": 107,
+  "versionName": "4.0.1",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "df4b8817d65ac7b6aec19f4a4d05966df4df18ea8e545f303cbbb24a638b422e",
+  "notes": "Photos match the viewfinder again: the soft background behind people is gone, and dim selfies are now merged from several frames."
+}
