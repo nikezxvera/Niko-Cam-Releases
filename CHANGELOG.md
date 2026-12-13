@@ -7,6 +7,25 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [4.0.2] - 2026-12-13
+
+Saved photos now sit on the viewfinder's brightness, and crushed blacks are lifted a little.
+
+### Fixed
+- **Photos no longer come out brighter than the viewfinder.** After the picture was matched to the viewfinder, the shadow-detail step lifted every shot by about half a stop. The picture now returns to the viewfinder's brightness, keeping the local detail.
+- **Pure-black patches in shadows.** Pixels that came out crushed to solid black are lifted up to 10 levels when the viewfinder shows no such blacks, so faces and dark clothes keep some detail.
+
+### What to check
+- Take a daylight shot and a dim-room shot: the saved photo should look as bright as the viewfinder, not brighter.
+- Take a backlit face or a shaded corner: the face should not be darker than the viewfinder and shadow detail should still show.
+- Take a very dark scene, like a night sky or a TV in a dark room: the blacks should stay black, not grey and milky.
+- Take a bright sky with clouds: the clouds keep their detail. Open an Ultra HDR shot in your gallery: no halo.
+- Settings > About: the app shows 4.0.2.
+
+### Known issues
+- Matching the viewfinder brightness takes back part of the shadow brightening, so shadows look a little less lifted than in 4.0.1.
+- Very dark scenes can look slightly grey because of the small black lift.
+
 ## [4.0.1] - 2026-12-13
 
 Photos look like the viewfinder again: the soft background behind people is gone, and dim selfies are merged from several frames like every other shot.
