@@ -1,0 +1,7 @@
+{
+  "versionCode": 109,
+  "versionName": "4.0.3",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "33ad55712aae149ece42060eaf4c450d6c56e0c09a56cdfe1d0d921c5f1aeb36",
+  "notes": "Selfies now take the viewfinder's exposure, faces are lifted toward the viewfinder, and shadow colour noise is cleaned."
+}
