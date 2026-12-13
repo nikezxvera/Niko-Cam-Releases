@@ -7,6 +7,23 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [4.0.6] - 2026-12-13
+
+Dim-room selfies get clean skin again: the front camera shoots at the screen's own exposure and blends up to six photos.
+
+### Fixed
+- **Smeared, streaky skin in dim-room selfies.** 4.0.5 let the camera pick a shorter shutter at twice the screen's gain, then cleaned the noise hard. Each photo now takes the same exposure the screen shows (about 1/15 s) with light processing, and up to six of them are blended, so dark areas keep their shades instead of going pure black.
+
+### What to check
+- Front camera, dim room: the face is about as bright as on the screen, skin shows real texture with no smear or vertical streaks, and the beard and hair keep their detail.
+- Hold the phone still for the shot: it takes a little longer (up to six photos at about 1/15 s); the photo is sharp and saves.
+- Front camera, bright room and back camera: pictures look the same as 4.0.5.
+- Settings > About: the app shows 4.0.6.
+
+### Known issues
+- Screen flash still sets its photos from the reading taken before the screen lights up, so the extra light does not yet lower the noise. A fix is planned.
+- The pictures are close to 3.1 but not identical, as in 4.0.5.
+
 ## [4.0.5] - 2026-12-13
 
 Photos go back to the 3.1 picture: real blacks, natural skin texture and hair detail, on the front and rear cameras.
