@@ -1,0 +1,7 @@
+{
+  "versionCode": 105,
+  "versionName": "3.6.1",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "9655f6c1bce732ce7652e294b638dc5379a4cc64345911ace7055079e4126bae",
+  "notes": "3.6.1: dim selfies, screen light, skin and hair detection, lit-screen text"
+}
