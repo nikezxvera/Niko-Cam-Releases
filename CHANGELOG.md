@@ -7,6 +7,44 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [4.0.0] - 2026-12-13
+
+A new app ID, photos built from the sensor's RAW data, a soft background behind people, and the retuned looks.
+
+### Install this one by hand
+- **4.0.0 is a new app (com.nikezverapps.nikocam).** The in-app updater can't move you to it. Download the APK from this release, install it, then uninstall the old Niko's Cam. Your photos stay in the gallery; settings start fresh.
+
+### Added
+- **Photos from RAW.** In Photo mode at 1x, front and rear, the burst is merged from the sensor's RAW frames and turned into the picture on the graphics chip, so dim shadows keep detail the camera's own JPEGs crush. Each picture is checked against the camera's JPEG first; if the framing or colour doesn't match, the JPEG path is used as before.
+- **Soft background behind people.** In Photo mode, when the on-phone model finds a person with a visible face filling a fair part of the frame, the background is softened like a wide lens. The person is left exactly as they were. No new mode.
+
+### Fixed
+- **Swiping between photos works again.** In the photo viewer the zoom was taking every finger drag, so the next photo never came. Now one finger swipes, two fingers zoom.
+- **Smoother gallery viewing.** The photos either side are loaded ahead, a zoomed photo can't be dragged off the screen, a photo you swipe away goes back to whole, zooming in loads the full-size picture so detail stays sharp, and a photo opened from the grid opens at once.
+- **Grid tiles update after finishing.** A photo that finishes while the gallery is open now shows its finished picture, not the instant one.
+
+### Changed
+- **Looks retuned as one family.** 12 of the 20 looks get subtler, vibrance-led recipes; The Big Screen, The Late Scene and The Last Light stay as they were. Colour looks hold back half their colour on skin.
+- **The newer look engine is used for every phone.**
+
+All new processing runs in the background (default on, no Settings rows).
+
+### What to check
+- Install 4.0.0 next to the old app, open it, then remove the old one.
+- A selfie and a rear shot in a dim room at 1x: shadows show more detail and less grain than 3.6.1. The photo record's pipe line starts "raw on".
+- A portrait of someone at arm's length in Photo mode: background soft, face and hair edges clean, no halo. The record shows "portrait".
+- A landscape, a person far away, or hands holding a menu with no face: no blur at all.
+- Take a dim 1x selfie and press back straight away: the photo still finishes, with no error.
+- A few looks (Green Label, Warm Memory): subtler colour, skin stays natural.
+- Gallery: swipe left and right through photos, pinch to zoom and pan, swipe on and come back (the photo is whole again).
+
+### Known issues
+- RAW photos cover Photo mode at 1x only. HDR bracket shots, Night, zoom, Macro and flash still use the camera's JPEGs.
+- The RAW frames are still merged on the main processor; only turning them into the picture runs on the graphics chip. Timing is in the photo record.
+- The soft background uses the person outline only, with no depth: everything behind is blurred evenly, and objects held out in front of the person can blur too.
+- A photo with the soft background is saved without the extra HDR brightness layer, so it looks the same on every screen.
+- A Photo shot that needs no processing at all (no HDR, no look, nothing to change) skips the soft background.
+
 ## [3.6.1] - 2026-12-13
 
 Front camera fixes from the 3.6.0 test: dim selfies, the screen light and the words on the lit screen.
