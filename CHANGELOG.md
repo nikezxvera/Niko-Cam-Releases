@@ -7,6 +7,30 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [4.0.3] - 2026-12-13
+
+Selfies get the viewfinder's exposure and a face that is not left dark, and the frame merge gets cleaner colour in the shadows.
+
+### Fixed
+- **Selfies no longer come out far brighter and muddier than the viewfinder.** A normal front selfie took a single frame that the camera exposed on its own (about three stops brighter than the viewfinder), and the match then pulled it back down. That frame now uses the viewfinder's exposure, with a shorter shutter when your hand is shaky.
+- **Faces under bright lamps are lifted toward the viewfinder's face brightness.** Only the face area is brightened, never above what the viewfinder showed and never in the bright parts.
+- **Colour blotches in dim shadows.** Merged dim shots get a gentle colour clean-up in the shadows that leaves edges and brightness alone.
+- **Dark hair and shadows are no longer crushed by the brightness hold.** The hold fades out in the deep shadows.
+- **Merge:** frames are aligned per tile instead of one shift for the whole picture, merge weights follow the noise, and a frame whose colour differs from the normal frame (a flare or a colour shift) is left out of that area.
+
+### What to check
+- Take a backlit selfie under ceiling lamps: the face should look as bright as the viewfinder's face, hair and glasses without a pale halo, lamps not flat white.
+- Take a dim indoor selfie: skin keeps its warmth, no colour blotches, no ghosting on hair or fingers. Shake the phone a little: the shot should stay sharp.
+- Take a selfie with a bright lamp in frame: no new coloured flare or ghost.
+- Take a daylight shot with blue sky and clouds: clouds keep their detail, no seams or blocky shadows in the sky.
+- Open an Ultra HDR shot in your gallery app: no halo, no sudden brightness jump.
+- Settings > About: the app shows 4.0.3.
+
+### Known issues
+- The new selfie, colour and merge steps are tuned from numbers, not yet judged on a phone, so the limits may need a nudge.
+- A selfie that is not mirrored and needs no other processing is saved as the camera's own file, so the face lift and colour clean-up do not run on it (the viewfinder exposure still applies).
+- The cyan blob some selfies show near lamps may be a flare of the lens itself; this release only stops merge frames from making it bigger.
+
 ## [4.0.2] - 2026-12-13
 
 Saved photos now sit on the viewfinder's brightness, and crushed blacks are lifted a little.
