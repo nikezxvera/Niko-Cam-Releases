@@ -7,6 +7,32 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [3.6.1] - 2026-12-13
+
+Front camera fixes from the 3.6.0 test: dim selfies, the screen light and the words on the lit screen.
+
+### Fixed
+- **Dim selfies no longer go dark.** The front camera's frames in a dim room now get the camera's light processing, the same the viewfinder uses, so the darkest parts keep their detail instead of going to black.
+- **Skin and hair detection starts.** In 3.6.0 the release build renamed a part the on-phone model needs, so it never ran. The photo record now also says why if it fails.
+- **Words on the lit screen are readable.** Mode names and the status lines turn dark while the screen is lit warm.
+
+### Changed
+- **Slower, steadier dim selfies.** Frames use the viewfinder's own 1/15 s (1/30 s when your hand is moving) at a lower ISO, and 4 to 6 frames are merged.
+- **Screen light only when it helps.** With Flash on, the screen lights only in a dark scene. When it fires, the whole screen lights up, viewfinder included, and shows "Hold still".
+
+All changes run in the background (default on, no Settings rows).
+
+### What to check
+- A selfie in a dim room: face brighter, shadows show detail, less grain than 3.6.0.
+- A selfie with Flash on in daylight: no screen light.
+- A selfie with Flash on in a dark room: whole screen lights warm with "Hold still".
+- While the screen is lit warm, mode names and status text are easy to read.
+- A portrait: the photo record shows skin and hair in the scene line, or "model" and a reason.
+
+### Known issues
+- Selfies far from the screen, or group selfies, get little help from the screen light; the RAW merge for selfies comes next.
+- A selfie at 1/15 s can blur if you or the subject move.
+
 ## [3.6.0] - 2026-12-13
 
 Faster shutter, finishing on the graphics chip, and skin, hair and sky handled apart. Also brings everything planned for 3.5.4.
