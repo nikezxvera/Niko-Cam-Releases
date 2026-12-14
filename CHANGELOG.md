@@ -7,6 +7,39 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [4.1.2] - 2026-12-14
+
+Filters now sit purely on top of the photo, and the viewfinder shows each filter exactly as the saved photo gets it. Dim selfies, merged shots and the longer shadow frame follow general rules across scenes, and the shutter press is a quick, smooth blink.
+
+### Changed
+- **Filters are a layer on top.** The picture under a filter is the same picture the shot saves with no filter, and the filter is applied on top, nothing more and nothing less. Nothing after the filter brightens, darkens or softens the photo any more. A photo that looks too dark is fixed in processing, never by changing the filter.
+- **The viewfinder shows the filter exactly.** The live view now runs the same filter maths as the saved photo: imported .cube filters show exactly, the sharpness slider shows its detail live, grain is sized to the saved photo (close-up included), and wide-colour (Display P3) photos are graded the same way in the viewfinder. The preview updates straight away when Ultra HDR, RAW or the lens changes.
+- **Close-up and 0.5x with a filter.** A photo with only a filter keeps the close-up crop and the 0.5x edge correction that the viewfinder shows.
+- **Smoother shutter.** The ripple-like picture that flew into the thumbnail is gone. The press now shows a short, soft dim of the viewfinder, and nothing at all when the phone's animations are turned off.
+
+### Fixed
+- **Dim selfie face on every route.** The face is now brought to the brightness of the face on the screen on every front-camera route, including the multi-frame one, where 4.1.1 skipped it.
+- **Curved line or ghost across the face in merged selfies.** Inside a face, where the frames disagree, the main frame now wins, and a single odd patch of alignment no longer leaves a seam.
+- **Dark rear shots in dim rooms.** The longer shadow frame can now lift the shadows up to the viewfinder's level (never above it), and it is no longer skipped for scenes with posters or pictures of animals.
+- **Noisy screen-flash selfies.** A selfie lit by the screen is blended from several frames again, as in 3.6.1, instead of one noisy frame.
+
+### What to check
+- The same scene with and without a filter (a built-in one and an imported .cube): the filtered photo looks like the plain photo with the filter on top, no darker, and matches the viewfinder.
+- Open the camera with a filter already chosen, compare the viewfinder with the saved photo, switch lenses and compare again.
+- Move the sharpness slider: the detail changes live in the viewfinder, and the saved photo is not softer than the viewfinder suggests.
+- Close-up mode and 0.5x with a filter: the saved framing matches the viewfinder. Close-up with a grainy filter: the grain looks about as strong as in the saved photo.
+- Front camera, mirroring on, dim room, with a filter: the photo under the filter matches the same shot without one.
+- Front camera, dim room, still and with a little head movement: the face is as bright as on the screen, with no line or ghost across the cheeks or glasses.
+- Front camera with the screen flash in a dark room: the face is clean, not streaky.
+- Back camera, a dim room: the shadows are not darker than the viewfinder.
+- Press the shutter a few times: a short soft dim, no ripple. With animations off in the phone's settings: no animation.
+- Settings > About: the app shows 4.1.2.
+
+### Known issues
+- The viewfinder shows the sharpness slider at screen scale, like the photo zoomed in, so on the whole photo it looks a little subtler. The Dream Veil glow and the grain's exact pattern in the viewfinder are close but not identical to the photo.
+- Without a filter, a 0.5x photo still skips the edge correction and a close-up photo still keeps the full ultra-wide frame, as in earlier versions. Planned for a later update.
+- A dim front shot can still use a shorter shutter than the viewfinder, and lights that flicker are not yet taken into account.
+
 ## [4.1.1] - 2026-12-14
 
 Dim-room selfies with the face as bright as the screen, sharper handheld shots, and a longer shadow frame that now really cleans the shadows.
