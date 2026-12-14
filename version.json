@@ -1,0 +1,7 @@
+{
+  "versionCode": 115,
+  "versionName": "4.1.2",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "fc89c3e0fda171813e36d3dcad19b496fcb2b3d889f66a3758f45781f5edb79b",
+  "notes": "Filters sit purely on top and show exactly in the viewfinder, face-bright dim selfies on every route, smoother shutter."
+}
