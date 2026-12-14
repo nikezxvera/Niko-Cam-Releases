@@ -7,6 +7,31 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [4.2.0] - 2026-12-15
+
+Dim rear photos are now made from the sensor's raw data, the way computational cameras build a low-light shot: several frames are lined up piece by piece and blended before the camera's own processing, so the photo keeps the viewfinder's look with less noise. The app decides this by itself from the light and the scene, with no new setting.
+
+### Changed
+- **Raw route for dim rear photos.** In Photo mode at 1x, when the room is dim (effective ISO 800 or more) and almost nothing in the viewfinder is blown out, the back camera takes 3 to 5 raw frames at the viewfinder's exposure (more in darker light) and blends them before any processing. The brightness and colour still follow the viewfinder. Bright scenes, scenes with a lamp or window blown out, flash, zoom, 0.5x, close-up, Night, manual exposure and RAW saving keep the 4.1.2 route.
+- **Frames line up piece by piece.** Raw frames are aligned in small tiles instead of with one shift for the whole frame, so a slight turn of the phone or a near subject no longer leaves the corners or the foreground noisier.
+- **Sharpest raw frame leads.** The raw blend is lined up with the sharpest frame and leaves clearly blurred ones out, as the normal blend already did.
+- **The capture record says which way a shot went** ("route raw: dim, iso1331, 0.2% clipped, x4" or "route 3.1: high contrast ..."), how many tiles moved, and which frame was sharpest.
+- "Merge frames in dim light" is respected: with it and HDR off, a dim shot stays one instant frame.
+
+### What to check
+- Back camera, a dim indoor scene with no bright lamp in view, handheld at 1x: compared with 4.1.2, cleaner shadows and fine detail, the same brightness as the viewfinder, no square patches of different grain. The record says "route raw".
+- The same room with a lamp or window in view: the record says "route 3.1: high contrast" and the photo looks like 4.1.2.
+- Bright daylight: looks the same as 4.1.2 ("route 3.1: bright").
+- Open the camera, switch to the front camera and back, and to Video and back: no slower than 4.1.2, the viewfinder as smooth, Ultra HDR still on.
+- Several dim shots in a row, handheld and a little shaky: none softer than in 4.1.2, and the next shot can be taken straight away.
+- Settings > About: the app shows 4.2.0.
+
+### Known issues
+- Dim scenes with a bright lamp or window still use the 4.1.2 route. Raw for them needs the app's own tone step, planned next.
+- Selfies do not take the raw route yet.
+- A raw-route shot takes a moment longer to finish saving than a 4.1.2 shot, since the raw frames are blended on the phone.
+- If the raw render cannot line up with the camera's own frame, the photo falls back to a blend of the same normal frames, which can be a little noisier than 4.1.2's longer shadow frame. The record then says "raw off".
+
 ## [4.1.2] - 2026-12-14
 
 Filters now sit purely on top of the photo, and the viewfinder shows each filter exactly as the saved photo gets it. Dim selfies, merged shots and the longer shadow frame follow general rules across scenes, and the shutter press is a quick, smooth blink.
