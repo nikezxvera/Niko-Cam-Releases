@@ -7,6 +7,31 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [4.1.1] - 2026-12-14
+
+Dim-room selfies with the face as bright as the screen, sharper handheld shots, and a longer shadow frame that now really cleans the shadows.
+
+### Fixed
+- **Dark face in dim-room selfies.** The whole selfie matched the screen but the face came out about 0.7 stops darker. The photo is now brightened slightly overall (never more than a quarter stop over the screen), then the face itself is brought up to the face on the screen. Blacks stay black.
+- **Blurred handheld shots.** Each photo in a burst is now checked for sharpness: the sharpest one leads the blend and clearly blurred ones are left out. When the hand is shaky on a lens without stabilisation (like 0.5x), the photos use a shorter shutter.
+- **Longer shadow frame barely used on steady shots.** Its safety limit held it to under a tenth of its strength. The limit now lets the darkest tones rise very slightly and the middle tones move a little, while the deep shadows stay no brighter than the viewfinder's.
+
+### What to check
+- Front camera, a dim room: the face is about as bright as on the screen, the rest of the photo is not brighter than the screen, beard and hair keep their detail and no part of the face turns grey or flat.
+- Front camera, a dim room with a lamp or window behind you: the hair and the room are not brighter than the screen showed.
+- Back camera at 0.5x, handheld with a little movement, next to the stock camera: the shot is about as sharp.
+- Back camera, a very dark room, handheld and a little shaky: the shot is not darker or grainier than in 4.1.0.
+- Ultra HDR on, a handheld shot with lamps in it, opened in Google Photos: no glow sitting beside the lamps.
+- Back camera, steady, a dim room with dark corners: the corners are cleaner than in 4.1.0 and not grey.
+- Back camera, bright daylight: looks the same as 4.1.0.
+- Ten quick shots in a row on each camera: every one is in the gallery.
+- Settings > About: the app shows 4.1.1.
+
+### Known issues
+- The very darkest parts of a dim selfie face can stay darker than on the screen: the camera's own photo has already made them black, and brightening them would only turn them grey.
+- A blend with fewer photos (blurred ones left out) can show a little more grain.
+- Screen flash and the early dark frames from before the press are unchanged from 4.1.0.
+
 ## [4.1.0] - 2026-12-13
 
 Cleaner shadows on the back camera and clean dim-room selfies: the camera now takes a real longer exposure for the shadows instead of brightening them afterwards.
