@@ -1,0 +1,7 @@
+{
+  "versionCode": 118,
+  "versionName": "4.3.0",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "bdd2c607d2455d6b7041a979d4042540541c17ba5318c5d0bb5671206e330093",
+  "notes": "JetBrains Mono across all layouts + Gallery Mat. All 6 watermarks redesigned."
+}
