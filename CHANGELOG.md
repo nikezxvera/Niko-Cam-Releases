@@ -3,6 +3,13 @@
 All notable changes to Niko's Cam are listed here, newest first. The GitHub Release
 for each version uses its section of this file as the release notes.
 
+## [4.3.1] - 2026-12-15
+
+Settings gear moved from the viewfinder overlay to the Look / Burst HDR data bar. The viewfinder glass is now clear. Tap the gear in the data bar to open Photo Settings (Flash, Timer, Ratio, Grid); tap the gear inside that sheet to reach full App Settings.
+
+### Changed
+- **Settings gear relocated.** The ⚙ icon no longer floats over the live viewfinder. It now sits at the right end of the Look · Burst HDR row, keeping all controls in one zone below the picture. Full App Settings are still one tap away — the ⚙ inside the Photo Settings sheet opens them.
+
 ## [Unreleased]
 
 - Nothing yet
