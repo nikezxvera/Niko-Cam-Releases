@@ -7,6 +7,19 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [4.2.1] - 2026-12-15
+
+The watermarks you stamp on your photos have a cleaner, more considered look. The Signature layout gets the biggest change: the app badge sits at the top on its own, the app name appears on a ruled line with thin horizontal lines extending to either side, and the camera details sit on a quieter line below. The separator between details throughout all layouts changes from the middle dot · to the bullet •, which reads more crisply at small sizes.
+
+### Changed
+- **Signature layout redesigned.** The single combined line "NIKO'S CAM | model | focal | aperture" is replaced by two lines: the brand name centred with thin horizontal rules, and a smaller "device • focal • aperture" detail line beneath.
+- **Detail separator is now •.** All layouts that show camera details use the bullet (U+2022) instead of the middle dot (U+00B7). Photos stored with the old dot are still read correctly.
+
+### What to check
+- Signature layout: the badge, ruled brand line, and detail line should all be visible and centred.
+- Apply any watermark layout to a photo taken before this update — focal length, aperture, shutter speed and ISO should still appear correctly.
+- Film layout sidebar: shot numbers should still show on old photos.
+
 ## [4.2.0] - 2026-12-15
 
 Dim rear photos are now made from the sensor's raw data, the way computational cameras build a low-light shot: several frames are lined up piece by piece and blended before the camera's own processing, so the photo keeps the viewfinder's look with less noise. The app decides this by itself from the light and the scene, with no new setting.
