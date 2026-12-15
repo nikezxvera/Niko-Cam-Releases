@@ -15,6 +15,9 @@ The watermarks you stamp on your photos have a cleaner, more considered look. Th
 - **Signature layout redesigned.** The single combined line "NIKO'S CAM | model | focal | aperture" is replaced by two lines: the brand name centred with thin horizontal rules, and a smaller "device • focal • aperture" detail line beneath.
 - **Detail separator is now •.** All layouts that show camera details use the bullet (U+2022) instead of the middle dot (U+00B7). Photos stored with the old dot are still read correctly.
 
+### Known issues
+None known.
+
 ### What to check
 - Signature layout: the badge, ruled brand line, and detail line should all be visible and centred.
 - Apply any watermark layout to a photo taken before this update — focal length, aperture, shutter speed and ISO should still appear correctly.
