@@ -7,6 +7,26 @@ for each version uses its section of this file as the release notes.
 
 - Nothing yet
 
+## [4.3.0] - 2026-12-15
+
+All six watermark layouts have been redesigned. Every layout now uses JetBrains Mono — a crisp, purpose-built monospaced typeface — for all text, giving the stamps a consistent, technical identity. The Gallery Mat layout is new in the picker, replacing the Palette Frame option.
+
+### Added
+- **Gallery Mat layout.** A clean white mat border surrounds the photo, with a footer strip below: the app badge on the left, brand name and shot details in the centre, and the timestamp right-aligned. The look suits printing and sharing where you want breathing room around the image.
+
+### Changed
+- **JetBrains Mono across all layouts.** Brand names, detail lines, tabular data and decorative text all use the bundled JetBrains Mono typeface (Regular and Bold weights) instead of system fonts.
+- **Picker updated.** Gallery Mat replaces Palette Frame in the layout picker. Palette Frame is still applied to any photo where it was saved.
+
+### Known issues
+None known.
+
+### What to check
+- All six layouts in the picker: Frame, AMOLED, Data Block, Film, Gallery Mat, Viewfinder HUD.
+- Text in every layout should appear in JetBrains Mono — recognisable by its clean, uniform spacing.
+- Gallery Mat: white border, footer with badge + brand + details + timestamp.
+- Photos stamped with Palette Frame before this update should still open with the Palette Frame look applied.
+
 ## [4.2.1] - 2026-12-15
 
 The watermarks you stamp on your photos have a cleaner, more considered look. The Signature layout gets the biggest change: the app badge sits at the top on its own, the app name appears on a ruled line with thin horizontal lines extending to either side, and the camera details sit on a quieter line below. The separator between details throughout all layouts changes from the middle dot · to the bullet •, which reads more crisply at small sizes.
