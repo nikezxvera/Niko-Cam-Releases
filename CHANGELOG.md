@@ -3,6 +3,47 @@
 All notable changes to Niko's Cam are listed here, newest first. The GitHub Release
 for each version uses its section of this file as the release notes.
 
+## [4.3.4] - 2026-12-16
+
+Back on 4.3.0's photo processing, with 4.3.3's screen changes kept and one settings icon. 4.3.1 to 4.3.3 were built on older 3.4.0 code by mistake, so they dropped everything from 3.5.0 to 4.3.0 and brought back things you had removed.
+
+### Back from 4.3.0 (missing in 4.3.1 to 4.3.3)
+- **3.1 photo look restored** (4.0.5): the older stacked tone steps stay off, so no beard and hair blotches.
+- **Long frame on the back camera** (4.1.0): one longer frame for cleaner shadows.
+- **Selfie work** (4.1.1): face tone for dark faces and the sharpest frame as the reference.
+- **Filters as a pure layer** (4.1.2): the camera shoots the original look and the filter sits on top, and the viewfinder runs the same filter maths as the saved photo.
+- **Dim-light raw route** (4.2.0): rear 1x shots in dim light go through the raw path, with scene HDR, zero-lag reference frames, GPU finish and the smoother shutter blink.
+- **JetBrains Mono** watermark font (4.3.0).
+
+### Removed again (came back in 4.3.1 to 4.3.3)
+- **Panorama and Slo-mo modes.** Modes are Night, Photo, Macro, Pro, Time-lapse and Video.
+- **Four switches:** Looks engine (beta), Swipe looks on the picture, Simple Pro tools and Front low-light route. They stay on with no switch, and a phone that turned one off in 4.3.1 to 4.3.3 gets it back on once at the first 4.3.4 launch.
+- **HDR levels:** no Burst HDR strength row and no Ultra HDR level row. HDR decides by scene.
+
+### Kept from 4.3.3
+- No grip pill in the top row.
+- The Photo sheet shows Photo and Pro rows together, with no tab switch.
+- Snappier animations and a faster launch, with imported looks loading off the main thread.
+
+### Changed
+- **One settings icon.** The gear at the end of the line under the picture is the only settings icon on the camera screen. It sits on the Look / Burst HDR bar in Photo, Macro and Night, and at the end of the Pro tiles and the numerals line in Pro, Video and Time-lapse. It opens the Photo sheet: Photo settings, Pro settings, and App settings for everything else. In 4.3.1 to 4.3.3 the gear opened full Settings directly and was missing in Pro, Video and Time-lapse.
+- The flash button stays where 4.3.0 had it: top left in Photo, Macro and Pro, crossed out while Off.
+
+### Fixed
+- **Imported looks at launch.** A saved imported look no longer comes back at launch when "Keep my look between launches" is off. (4.3.3 restored it at every launch.)
+- **4.3.3's notes were wrong about Pro.** The Pro section shows Burst HDR, Ultra HDR, quality, histogram, level, peaking, zebra, points and the Look, Tone, Photo intelligence and Settings links, not EV, WB, Focus and ISO.
+
+### What to check
+- Take a dim selfie and a dim back-camera shot: they should look like 4.3.0 again.
+- The mode strip has no Pano and no Slo-mo.
+- Settings has no Looks engine, Swipe looks, Simple Pro tools or Front low-light route switches, and the Photo sheet has no HDR level rows.
+- The gear shows in every mode and opens the Photo sheet. App settings in the sheet opens full Settings.
+- Pick an imported look, close the app and open it again. The look should be gone unless "Keep my look between launches" is on.
+- The update installs over 4.3.3 without asking to uninstall.
+
+### Known issues
+- None known.
+
 ## [4.3.3] - 2026-12-16
 
 UI polish: unified settings, flash always visible, snappier animations, faster launch.
