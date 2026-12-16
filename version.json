@@ -1,0 +1,7 @@
+{
+  "versionCode": 123,
+  "versionName": "4.4.0",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "ab7321dad140fbe552ca3b31c1f210488c6b70424ad4a051ba245c4a00b63cf2",
+  "notes": "Faster shutter, smoother opening and sheets, and dark low-light selfies fixed."
+}
