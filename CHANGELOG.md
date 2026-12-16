@@ -3,6 +3,21 @@
 All notable changes to Niko's Cam are listed here, newest first. The GitHub Release
 for each version uses its section of this file as the release notes.
 
+## [4.3.2] - 2026-12-16
+
+Hotfix: 4.3.1 shipped with the wrong applicationId and could not OTA-install over 4.3.0. Correct id restored.
+
+### Fixed
+- **OTA broken from 4.3.0.** The 4.3.1 APK carried the old applicationId (`com.aistudio.nikoscam.vxkmpq`); Android rejected it as a different app. 4.3.2 ships with the correct id (`com.nikezverapps.nikocam`) and OTA from 4.3.0 works again.
+
+### What to check
+- On a phone running 4.3.0, tap Check for updates. The 4.3.2 update should be offered and install without asking you to uninstall first.
+- After updating, About screen shows 4.3.2.
+- Settings gear is at the right end of the Look · Burst HDR bar, and viewfinder is clear.
+
+### Known issues
+- None known.
+
 ## [4.3.1] - 2026-12-16
 
 Settings gear moved from the viewfinder overlay to the Look / Burst HDR data bar. The viewfinder glass is now clear.
