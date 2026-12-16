@@ -3,6 +3,31 @@
 All notable changes to Niko's Cam are listed here, newest first. The GitHub Release
 for each version uses its section of this file as the release notes.
 
+## [4.4.0] - 2026-12-17
+
+Faster and smoother, with photos processed exactly as in 4.3.4 except dark low-light selfies.
+
+### Faster
+- **Shutter is free sooner.** The shutter button and screen come back as soon as the photo is saved, instead of waiting for the final processing. The finished photo still replaces the saved one in the background, with the same steps as 4.3.4.
+- **Smoother opening.** The app ships a startup profile so its own code is ready sooner, and the splash screen stays until the camera screen is built, instead of showing a screen that stutters while it loads.
+
+### Smoother
+- **Soft spring motion.** The Photo sheet, quick sheet, side rail and Settings page now grow in on a soft spring, with no visible bounce. Closing is unchanged. With reduced motion on, they appear without animation, as before.
+- The single settings gear from 4.3.4 stays as it is.
+
+### Fixed
+- **Dark low-light selfies.** A selfie in dim light where the camera slows the shutter instead of raising sensitivity (for example ISO 384 at 1/15 s) was treated as bright and could come out with a black face. Those selfies now count as dim and get the same single-frame dim-selfie handling as darker selfies. Bright selfies and all back-camera shots are unchanged.
+
+### What to check
+- Take several photos in a row: the shutter should be ready again right after each one, and each photo should look the same as it would in 4.3.4.
+- Open the Photo sheet, the quick sheet and Settings: they should grow in smoothly and close as before.
+- Open the app from cold: the splash should stay briefly, then the camera should appear without a stutter.
+- Take a selfie in a dim room or car: the face should match what the screen showed.
+- The update installs over 4.3.4 without asking to uninstall.
+
+### Known issues
+- Shadows in dark back-camera shots can still look crushed, as in 4.3.4. This is planned for a later update.
+
 ## [4.3.4] - 2026-12-16
 
 Back on 4.3.0's photo processing, with 4.3.3's screen changes kept and one settings icon. 4.3.1 to 4.3.3 were built on older 3.4.0 code by mistake, so they dropped everything from 3.5.0 to 4.3.0 and brought back things you had removed.
