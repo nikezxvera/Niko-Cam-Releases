@@ -3,6 +3,31 @@
 All notable changes to Niko's Cam are listed here, newest first. The GitHub Release
 for each version uses its section of this file as the release notes.
 
+## [4.3.3] - 2026-12-16
+
+UI polish: unified settings, flash always visible, snappier animations, faster launch.
+
+### Changed
+- **Single settings entry.** The small white grip pill in the viewfinder top row is removed. The gear icon at the right end of the Look · Burst HDR bar is now the only way to open settings — cleaner HUD, one less button to explain.
+- **Flash icon always visible.** The flash icon shows in the top-left of the viewfinder at all times in Photo, Macro and Pro modes. Dimmed when off, accent-coloured when Auto or On — no more hunting for it.
+- **Settings sheet shows Photo and Pro together.** Opening the settings sheet now shows both the Photo section (Flash, Timer, Ratio, Grid) and the Pro section (EV, WB, Focus, ISO) without needing to switch tabs. Pro controls are reachable from any mode.
+- **Snappier animations.** UI tap response and panel transitions are noticeably faster (20–30% shorter across the board). The pill/tab spring has a crisper snap. App launch animation tightened from 450 ms to 280 ms.
+
+### Fixed
+- **Faster app launch.** LUT files and legacy data cleanup now load on a background thread instead of the main thread, reducing startup jank on phones with many imported looks.
+- **Reduced unnecessary redraws.** The camera data bar no longer triggers a full UI redraw when telemetry values are unchanged, cutting render-thread work during live preview.
+
+### What to check
+- Viewfinder top row has no grip pill; only the data bar gear opens settings.
+- Flash icon visible top-left in Photo mode when flash is Off (dimmed). Accent-coloured when flash is Auto or On.
+- Opening settings sheet in Photo mode shows Flash/Timer/Ratio/Grid AND EV/WB/Focus/ISO without tapping a tab.
+- Opening settings sheet in Video mode: Photo rows still present; Pro rows may be empty — confirm no crash.
+- UI transitions feel noticeably snappier (taps, panel open/close, tab switches).
+- After a cold launch with several imported looks, viewfinder appears without lag.
+
+### Known issues
+- None known.
+
 ## [4.3.2] - 2026-12-16
 
 Hotfix: 4.3.1 shipped with the wrong applicationId and could not OTA-install over 4.3.0. Correct id restored.
