@@ -1,0 +1,7 @@
+{
+  "versionCode": 122,
+  "versionName": "4.3.4",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "cc6e150a6baa3fe5af7109f8a73610700fc8b20af0ea52e29d434fba1e1e07a5",
+  "notes": "Back on 4.3.0 photo processing: 3.1 look, long frame, selfie fixes, filter layer and raw route return. Pano, Slo-mo, the four switches and HDR levels removed again. One settings gear opens Photo settings in every mode. Imported look no longer returns at launch when Keep my look is off."
+}
