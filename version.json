@@ -1,0 +1,7 @@
+{
+  "versionCode": 121,
+  "versionName": "4.3.3",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "3f3fb3c4a81201bf706898de03044633e203e21e88e5b7283309680da6bec1da",
+  "notes": "UI polish: unified settings, flash always visible, snappier animations, faster launch. Fixes LUT selection lost on relaunch."
+}
