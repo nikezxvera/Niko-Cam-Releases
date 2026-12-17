@@ -3,6 +3,25 @@
 All notable changes to Niko's Cam are listed here, newest first. The GitHub Release
 for each version uses its section of this file as the release notes.
 
+## [4.5.0] - 2026-12-18
+
+Steadier handling, with photos processed exactly as in 4.4.1.
+
+### Handling
+- **Portrait photos stay portrait.** Before, a photo taken lying down, top-down or with the phone tipped a little could save sideways. Now the camera only turns to landscape when the phone is clearly on its side (about a 28 degree lean) for a moment, and a phone held near flat keeps the way it was last held upright.
+- **Smoother panning.** While the phone is turning, the app reads the live picture for its own screen effects at most once a second, never twice in the same moment, and scene recognition waits until you stop. The viewfinder should no longer stutter as you pan.
+
+### What to check
+- Lie down and take a selfie, then hold the phone flat over a desk and take a photo: both should save the right way up.
+- Turn the phone to landscape and take a photo: it should save as landscape after a short moment, not on a small wobble.
+- Pan slowly across a room, with and without a look on: the viewfinder should move smoothly.
+- Point at a face right after a pan and take a photo: the face should be metered as before.
+- The update installs over 4.4.1 without asking to uninstall.
+
+### Known issues
+- Shadows in dark back-camera shots can still look crushed, as in 4.4.1. The RAW route keeps them, and widening it is planned for 4.6.
+- When you take many photos faster than the phone can finish them, a few of the last ones may be saved as the camera's own photo, without your look applied.
+
 ## [4.4.1] - 2026-12-17
 
 Closer to the stock camera's feel: the shutter never says no, focus lands at once, and HDR and Night decide for themselves. Built on 4.4.0, with its photo processing unchanged for normal shots.
