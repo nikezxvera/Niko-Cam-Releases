@@ -3,6 +3,38 @@
 All notable changes to Niko's Cam are listed here, newest first. The GitHub Release
 for each version uses its section of this file as the release notes.
 
+## [4.4.1] - 2026-12-17
+
+Closer to the stock camera's feel: the shutter never says no, focus lands at once, and HDR and Night decide for themselves. Built on 4.4.0, with its photo processing unchanged for normal shots.
+
+### Shutter and focus
+- **The shutter always takes the shot.** Before, a tap did nothing while four photos were still finishing. Now a shot taken while the phone is still busy is a single frame instead of a burst, and the gallery thumbnail ring keeps turning until the earlier photos are done.
+- **Focus lands at once.** A double-tap no longer flips the camera, so a focus tap no longer waits a moment for a possible second tap. Use the flip button to change camera.
+
+### HDR and Night decide for themselves
+- **No Burst HDR switch.** The line under the picture shows only the look and the gear; the Photo sheet has no Burst HDR row. Each photo gets as much HDR as its scene needs, as 4.4.0 did with the switch on.
+- **Dark scenes take a night shot in Photo.** On the back camera, when the scene stays dark for a moment, a moon chip says "Night shot on" and the next photo is a night shot. Tap the chip to skip it for one photo. The hint asking you to switch to Night is gone.
+- **No 3 s, 6 s or Deep choice in Night.** How long a night shot takes now follows the light and how steady the phone is (longer when braced or very dark, shorter when the hand shakes). Night always uses the app's own night merge.
+
+### Brightness and looks
+- **See-through brightness cue.** The track is a thin line with a soft shadow and a sun outline, with no grey circles, and the number shows only while you drag.
+- **Look strength sits above the shutter.** It is a row of small yellow tick marks where your thumb already is, and it looks nothing like the brightness cue. The strength bubble in the picture's corner, the strength chip on the name card and the arrow buttons are gone. Swipe the picture to change look; the dots show where you are.
+- **The look name card fades** about a second after you change look, so the picture is clear again.
+
+### What to check
+- Tap the shutter fast, eight to ten times in a row: every tap should take a photo, and the last few should look normal.
+- Tap to focus anywhere: the focus ring should appear right away. Double-tap should not flip the camera.
+- Point the back camera at a dark room in Photo: the moon chip should appear after a moment and the photo should come out like a Night photo. Tap the chip and take one photo: it should be a normal photo, and the chip should go back to "Night shot on" after.
+- In Night mode, take a shot handheld and one with the phone resting: the resting one may take longer and should be cleaner.
+- Drag the brightness cue: it should be easy to see on bright and dark scenes, with the number showing only while you drag.
+- Open looks, swipe the picture between looks, then set strength with the tick marks above the shutter. The name card should fade after a second.
+- The update installs over 4.4.0 without asking to uninstall.
+
+### Known issues
+- A night shot taken from Photo has not yet been checked against the viewfinder on a real phone; it may look brighter than the screen.
+- When you take many photos faster than the phone can finish them, a few of the last ones may be saved as the camera's own photo, without your look applied.
+- Shadows in dark back-camera shots can still look crushed, as in 4.4.0.
+
 ## [4.4.0] - 2026-12-17
 
 Faster and smoother, with photos processed exactly as in 4.3.4 except dark low-light selfies.
