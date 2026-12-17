@@ -1,0 +1,7 @@
+{
+  "versionCode": 124,
+  "versionName": "4.4.1",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "d1e314bb8e5a81d30746f72203457398557ea0250527941a8d2d2c4c78817276",
+  "notes": "The shutter always takes the shot, focus lands at once, HDR and Night decide for themselves, a see-through brightness cue, and look strength just above the shutter."
+}
