@@ -1,0 +1,7 @@
+{
+  "versionCode": 125,
+  "versionName": "4.5.0",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "995eb0b2d6c5d6801c1765c5b756236c0311ed68954c7a74db748252fcddd09c",
+  "notes": "Portrait photos stay portrait, and panning is smoother. Photos look the same as 4.4.1."
+}
