@@ -1,0 +1,7 @@
+{
+  "versionCode": 126,
+  "versionName": "4.6.0",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "2394699ae271bcbdb4811153870c68daf7477279a29c0f671903c37b0d2d2368",
+  "notes": "Deep Night chip and new screen animations. More dim and bright-and-dark shots use the RAW route, so shadows keep their detail."
+}
