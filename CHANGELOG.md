@@ -3,6 +3,37 @@
 All notable changes to Niko's Cam are listed here, newest first. The GitHub Release
 for each version uses its section of this file as the release notes.
 
+## [4.6.0] - 2026-12-19
+
+More photos are made from the sensor's RAW data, which keeps shadows that the camera's own processing turned black. Bright, even scenes are processed as in 4.5.0.
+
+### Photos
+- **Dim indoor shots use the RAW route from ISO 400.** Before, only shots at ISO 800 and above took it. Evening rooms and desks under a lamp now get the same clean shadows the darkest shots already had.
+- **Bright and dark in one frame.** When the scene has a real patch of bright light (a lamp strip, a window, a lit mirror) beside a real share of shadow (dark clothes, a dark floor), the photo is now taken from RAW frames shot a little darker than the screen, at any brightness. The app brings the picture back to the screen's brightness itself, so the shadows keep their detail and the bright light fades smoothly to white instead of a flat white patch.
+- **Quick repeat shots stay on the RAW route.** Before, a second dim photo taken a second or two after the first fell back to the older processing and could come out crushed. Now the second shot takes RAW frames too, when the phone has the memory for both.
+- **Fewer blotches in dark areas.** On the older processing route, the way frames are mixed in the shadows is smoothed over a wider area, so noise no longer turns dark floors, hair and clothes into patches. Brighter parts of the photo are mixed exactly as before.
+
+### Screen
+- **Deep Night.** The night chip in Photo now says "Deep Night on". When a dark scene turns it on, the moon swings up into place; tapping it to skip one photo draws a line through the moon.
+- **Tap to focus.** The ring draws itself where you tap, a gap turns while the lens searches, and the ring closes and turns yellow when focus lands.
+- **Swiping looks.** The yellow dot under the picture stretches toward the next look and settles there, instead of jumping.
+- **Switch camera.** The arrows make a half turn each time you switch between the back and front camera.
+- **AE/AF lock.** The lock pill springs in and its small lock clicks shut.
+- With the phone's Remove animations setting on, all of these show their end state at once.
+
+### What to check
+- A mirror selfie by a lit strip or a lamp, in dark clothes: the clothes should show texture, and the light should fade to white rather than end in a hard flat edge.
+- A dim room or a desk under a lamp, about the brightness that gave ISO 400 to 800 before: shadows should look cleaner than in 4.5.0.
+- Two dim shots about two seconds apart: both should look alike.
+- Tap to focus, swipe between looks, switch camera, long-press to lock, and a dark scene for the Deep Night chip: each should move smoothly, with no stutter.
+- Bright, even scenes (posters, a well-lit room): they should look the same as in 4.5.0.
+- The update installs over 4.5.0 without asking to uninstall.
+
+### Known issues
+- On a bright-and-dark shot, the preview that shows straight after the tap can look darker for a moment until the photo is finished.
+- Dim selfie skin and hair, and the frames the app drops at launch, are still as in 4.5.0; they are planned for 4.7.
+- When you take many photos faster than the phone can finish them, a few of the last ones may be saved as the camera's own photo, without your look applied.
+
 ## [4.5.0] - 2026-12-18
 
 Steadier handling, with photos processed exactly as in 4.4.1.
