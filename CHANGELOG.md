@@ -3,6 +3,35 @@
 All notable changes to Niko's Cam are listed here, newest first. The GitHub Release
 for each version uses its section of this file as the release notes.
 
+## [4.7.0] - 2026-12-20
+
+Zoomed and very dark shots get the RAW route, the gallery opens on the photo, and a photo's watermark can be changed later on the same file.
+
+### Photos
+- **Zoomed shots up to about 2x use the RAW route.** In 4.6.0 any zoom kept a shot on the older processing. From 1x to just under 2x on the main camera, dim and high-contrast shots now come from RAW frames too, framed exactly like the zoomed picture. From 2x the camera reads the sensor at full detail for zoom, so those shots stay as before.
+- **Deep black areas.** When the screen shows a real share of near-black areas next to ordinary shadows (a dark logo, a black screen, a dark coat), the photo is taken from RAW frames, so the black parts keep their texture instead of turning flat black.
+
+### Gallery
+- **Photo first.** Opening a photo shows it big, with Edit, Share (now with its word) and Delete under it, and a row of your five most recent photos with a Show all photos button. Tap a recent photo to jump to it.
+- **A photo grows out of its square.** Open a photo from the grid and it grows out of its tile; close it and it goes back into the tile it came from. The grid stays underneath. With the phone's Remove animations setting on, it just appears and goes.
+
+### Watermark
+- **Change a photo's watermark later.** In the editor, the new Watermark tab shows the photo with each watermark (or none) and saves your pick over the same photo, so you never get a second copy. Photos taken with 4.7.0 or newer can be changed; older ones can't, because the picture under their watermark wasn't kept.
+- To make this possible, a photo with the viewfinder-style watermark keeps a copy of the picture under its bottom strip and corners inside the file, which makes the file about 1 MB bigger. Framed photos and photos without a watermark keep only a few bytes.
+
+### What to check
+- A dim or high-contrast shot at 1.5x and 1.9x: it should look as clean as the same shot at 1x, framed like the screen.
+- A dark logo, a black TV or a dark coat in a normal room: the black areas should show texture, not one flat black.
+- Open a photo from the grid, swipe a few, then go back: it should grow out of its tile and go back into the tile of the photo on screen, with no flash.
+- In the editor, change a new photo's watermark from the viewfinder style to the white frame, then to none, then back: each time it should stay one photo in the gallery, with HDR brightness kept on an HDR screen.
+- The update installs over 4.6.0 without asking to uninstall.
+
+### Known issues
+- Each watermark change saves the picture once more at your photo quality, so changing it many times can soften it slightly.
+- Photos taken before 4.7.0 can't have their watermark changed.
+- Shots at 2x and beyond still use the older processing, so crushed shadows can still show there.
+- Dim selfie skin and hair, and the frames the app drops at launch, are still as in 4.6.0.
+
 ## [4.6.0] - 2026-12-19
 
 More photos are made from the sensor's RAW data, which keeps shadows that the camera's own processing turned black. Bright, even scenes are processed as in 4.5.0.
