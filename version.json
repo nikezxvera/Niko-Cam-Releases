@@ -1,0 +1,7 @@
+{
+  "versionCode": 127,
+  "versionName": "4.7.0",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "ee7a0dc96f7f6a2dc8aaef27f7e6185d0ff5a9bc0bb84032eef272cab63eea04",
+  "notes": "RAW route for zoom up to about 2x and for deep black areas, Photo first gallery with the grow-from-tile motion, and a Watermark tab in the editor that changes a photo watermark on the same file."
+}
