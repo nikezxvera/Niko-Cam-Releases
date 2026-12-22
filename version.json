@@ -1,0 +1,7 @@
+{
+  "versionCode": 128,
+  "versionName": "4.8.0",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "d5e0037921ea8e6f954ab6d9f4ac281bd188826700435cfae1320c5c99cfc37a",
+  "notes": "A full redesign: photos grow out of their small picture and pull down to close, looks sit just above the shutter, slide to zoom, and nothing covers your photo or its watermark. New photos are always first. How photos and videos are made has not changed."
+}
