@@ -3,6 +3,46 @@
 All notable changes to Niko's Cam are listed here, newest first. The GitHub Release
 for each version uses its section of this file as the release notes.
 
+## [4.8.0] - 2026-12-22
+
+A full redesign of the screens: everything follows your finger, the main controls sit in thumb reach, and nothing covers your photo. How photos and videos are made has not changed.
+
+### Camera
+- **The shutter never moves.** It stays in the same place in every mode and with every panel open.
+- **Looks in thumb reach.** The look's name sits just above the shutter. Swipe it to change the look with the light sweep, or tap it to see all the looks, with Adjust, strength and Done under the shutter.
+- **Slide to zoom.** Slide along the zoom pill; it says the zoom and clicks into place at each lens.
+- **Mode words follow your finger**, on the words and on the picture.
+- **Pro.** One ruler on the picture's bottom edge, with your values above the shutter.
+- **Photo settings moves with your finger.** Push it down to close it.
+
+### Photos
+- **A photo grows out of its small picture** and goes back into it. Pull it down to close.
+- **Nothing covers the photo or its watermark.** Edit, Share, Details and Delete sit under it.
+- **Select is at the bottom** in all photos.
+
+### Editor
+- **New layout.** The whole photo stands above the tools: Filters, Adjust, Crop, Spots, Details and Watermark. Undo, Redo and Save copy are at the bottom.
+- **Undo covers spots too**, and deleting an imported LUT asks first.
+
+### Fixed
+- A new photo could show as "167 / 255" instead of "1 / 255". The newest photo is now always first.
+- Buttons covered the bottom of the photo and its watermark.
+
+### What to check
+- Take a photo and tap its small picture straight away: it should grow out of it and say "1 / " and your number of photos.
+- Pull the photo a little and let go, then a lot: it should go back, then close into the small picture, with the camera ready.
+- Swipe the look's name above the shutter, then tap it and try Adjust, strength and Done.
+- Slide along the zoom pill and stop at each lens.
+- Open a photo in the editor, use each tool once, undo and redo, then Save copy: the original should be unchanged.
+- Delete a photo and tap Undo.
+- Record a video and play it: it should be exactly as before.
+- The update installs over 4.7.0 without asking to uninstall, and your settings and imported LUTs are still there.
+
+### Known issues
+- This redesign was checked with tests and drawn screens, not yet on a phone.
+- Cropping a photo in the editor also cuts its watermark strip, as before.
+- Right after "Save over" in the Watermark tool, the photo screen can show the old watermark for a moment.
+
 ## [4.7.0] - 2026-12-20
 
 Zoomed and very dark shots get the RAW route, the gallery opens on the photo, and a photo's watermark can be changed later on the same file.
