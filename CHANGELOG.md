@@ -3,6 +3,40 @@
 All notable changes to Niko's Cam are listed here, newest first. The GitHub Release
 for each version uses its section of this file as the release notes.
 
+## [4.9.0] - 2026-12-27
+
+Deleting from the photo screen works again, and zoomed photos come out clean instead of painted. The screens are the same as 4.8.0.
+
+### Photos
+- **Zoomed photos without the smear.** From 2x up, when nothing in the scene is blown out, the camera takes five frames at the viewfinder's brightness and merges them, so faces and hair keep their texture. Bright scenes like a window or the sky keep the 4.8 blend so highlights still hold, with the frames now lined up piece by piece.
+- **Shorter frames the further you zoom,** about 1/60 s at 5x, so the hand's shake doesn't blur them.
+- **Sharpening only where the picture was enlarged.** The 5x lens gets none of the extra zoom sharpening (it enlarges nothing), 2.5x gets a little, 10x more.
+- **One white balance per photo.** Every frame of a merged photo uses the white balance the viewfinder had settled on, so the frames can't disagree in colour.
+- Under 2x and on the front camera, everything else is made exactly as in 4.8.0.
+
+### Fixed
+- The "Delete this photo?" question sat under the gesture bar, so its buttons couldn't be pressed. It now sits above it, and Back keeps the photo.
+- The other questions (deleting several photos, deleting a LUT, Save over in Watermark) also stay above the gesture bar.
+
+### Behind the scenes
+- Each photo's details now list the noise reduction and sharpening every frame was taken with, the viewfinder's frame rate, and each sharpening pass.
+
+### What to check
+- Open a photo, tap Delete: the question's buttons sit above the gesture bar. Delete, then Undo, then delete again and confirm the phone's own prompt.
+- With the question open, swipe Back: the question closes and the photo stays.
+- Select several photos in All photos and delete them; delete an imported LUT; try Save over in the Watermark tool.
+- Indoors, take the same face at 1x, 2.5x and 5x: hair and skin should look natural, not painted. Compare 5x with the stock camera at 100 %.
+- At 3x, point at a bright window: the sky and window should keep their detail.
+- At 5x in a dim room, check the noise against 4.8.0.
+- A lamp-lit room at 1x: the colour should match the viewfinder.
+- The update installs over 4.8.0 without asking to uninstall, and settings and LUTs are still there.
+
+### Known issues
+- Built and tested with unit tests only, not yet on a phone.
+- Zoomed photos in dark areas are as dark as the viewfinder shows; 4.8's brighter-frame lift is no longer used when zoomed in a scene with no clipped highlights.
+- Zoom between 2x and 4.9x merges frames but doesn't add detail beyond one sharp frame yet (planned for 5.0).
+- Cropping a photo in the editor also cuts its watermark strip, as before.
+
 ## [4.8.0] - 2026-12-22
 
 A full redesign of the screens: everything follows your finger, the main controls sit in thumb reach, and nothing covers your photo. How photos and videos are made has not changed.
