@@ -1,0 +1,7 @@
+{
+  "versionCode": 129,
+  "versionName": "4.9.0",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "c7140466f26d8bf11b0f4e8041b967865a2fdcd56b00fb989f9ce09c064eee47",
+  "notes": "Deleting from the photo screen works again, and zoomed photos come out clean instead of painted: five merged frames at the viewfinder brightness, shorter frames as you zoom, sharpening only where the picture was enlarged. One white balance for every frame of a photo."
+}
