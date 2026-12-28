@@ -3,6 +3,33 @@
 All notable changes to Niko's Cam are listed here, newest first. The GitHub Release
 for each version uses its section of this file as the release notes.
 
+## [4.9.1] - 2026-12-28
+
+The viewfinder no longer jumps brighter and bluer after each photo, and dim zoomed shots keep the shadows the viewfinder showed. Last update of 2026.
+
+### Shooting
+- **Steadier viewfinder after the shutter.** While a photo's frames are taken, the viewfinder keeps its brightness and colour where they were, and lets go just after the last frame. Before, it came back about a quarter brighter and then briefly blue (4.8 and 4.9.0 both did this). Flash, Night, the front low-light route and Pro's manual exposure work as before.
+
+### Photos
+- **Zoomed shadows like the viewfinder.** From 2x up in scenes with nothing blown out, the frames now use the viewfinder's own tone, so dark areas keep the detail you saw instead of turning pure black.
+- **Dim 5x shots sharpened for the lens really used.** In a dim room the phone takes a 5x shot with the main lens, not the 5x lens. The app now reads which lens took the photo and sharpens for how much it was really enlarged.
+
+### Behind the scenes
+- The log now has one line per photo with the viewfinder's longest pause after the press, the focus wait and how long the frames took, so the remaining pause can be measured.
+
+### What to check
+- Take a few photos at 1x and 5x: after the shutter blink, the viewfinder should come back at the same brightness and colour, with no blue moment.
+- Dim room at 3x to 5x: dark areas should look like the viewfinder, not solid black. Compare with stock at 100 %.
+- Dim room at 5x: compare hair and skin with 4.9.0 and with stock.
+- Share the full log after a few shots: look for the "ShotTiming" and "Zoom lens in use" lines.
+- Flash, Night and a selfie still work as before.
+
+### Known issues
+- Built and tested with unit tests only, not yet on a phone.
+- The viewfinder still pauses for a moment after the press; this update stops the jump that follows the pause, and the new log line measures the pause for a later fix.
+- At 1x, very dark corners can still go pure black (unchanged from 4.9.0).
+- In very dim rooms, zoom past 2x still has more noise than stock; more light per zoomed photo is planned for 5.0.
+
 ## [4.9.0] - 2026-12-27
 
 Deleting from the photo screen works again, and zoomed photos come out clean instead of painted. The screens are the same as 4.8.0.
