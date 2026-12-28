@@ -1,0 +1,7 @@
+{
+  "versionCode": 130,
+  "versionName": "4.9.1",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "64077e0256c364cc4b7a182302ddd9ba78e9df5c51fc050a363b30998311567f",
+  "notes": "Steadier viewfinder after each photo, zoomed shadows like the viewfinder, dim 5x sharpened for the lens really used."
+}
