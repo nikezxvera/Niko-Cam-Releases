@@ -1,0 +1,7 @@
+{
+  "versionCode": 131,
+  "versionName": "4.10.0",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "5b8a0fed34f7f049a572142f97f79f7e136d4abd6d5fef3a5cc9fa5195665786",
+  "notes": "The first part of 5.0: the viewfinder keeps moving through a shot, the zoom number rolls, hold the shutter for a quick video, Night sits right of Photo."
+}
