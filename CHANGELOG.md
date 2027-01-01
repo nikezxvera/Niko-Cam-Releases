@@ -3,6 +3,35 @@
 All notable changes to Niko's Cam are listed here, newest first. The GitHub Release
 for each version uses its section of this file as the release notes.
 
+## [4.10.0] - 2027-01-02
+
+The first part of Niko's Cam 5.0, as a test version: the viewfinder keeps moving while a photo is taken, the zoom number rolls, and holding the shutter records a video.
+
+### Shooting
+- **The viewfinder keeps moving through a shot.** The frames taken at the viewfinder's own brightness now also go to the screen, so the picture no longer stands still after the press. The darker and brighter frames never show on screen, so nothing jumps.
+- **Hold the shutter for a quick video.** In Photo, touch and hold the shutter to record, and let go to stop. A double buzz says recording started. It stays in Photo and uses your current look.
+- **Night sits to the right of Photo,** as on the stock camera. The modes now run Photo, Night, Video, Pro, Time-lapse.
+
+### Screen
+- **The zoom number rolls** digit by digit when it changes, instead of jumping. With the phone's animations off it simply changes.
+- **A swipe down no longer opens the settings sheet,** because the sheet rises from the bottom. The gear opens it with one tap, and a swipe down still puts the looks away.
+
+### Behind the scenes
+- The ShotTiming line in the log now also counts the app screen's own frames after the press and says when the viewfinder came back after the frames were taken, so the rest of the pause can be pinned to the camera or the app.
+
+### What to check
+- Take a few photos at 1x and 5x: the viewfinder should keep moving after the shutter blink. A screen recording of one 1x and one 5x shot helps.
+- Touch and hold the shutter in Photo for a few seconds, then let go: a video should be saved, and the camera should be back in Photo.
+- A very quick hold, about half a second, should still save a short video or nothing, with no stuck recording.
+- Swipe through the modes: Photo, Night, Video, Pro, Time-lapse.
+- Pinch to zoom and slide the zoom pill: the number should roll smoothly.
+- Share the full log after a few shots: look for the "ShotTiming" lines.
+
+### Known issues
+- Built and checked with the automatic tests only, not yet on a phone.
+- This is a test version on the way to 5.0. Photo processing is the same as 4.9.1.
+- Video is now three swipes from Photo; holding the shutter is the quick way in.
+
 ## [4.9.1] - 2026-12-28
 
 The viewfinder no longer jumps brighter and bluer after each photo, and dim zoomed shots keep the shadows the viewfinder showed. Last update of 2026.
