@@ -3,6 +3,29 @@
 All notable changes to Niko's Cam are listed here, newest first. The GitHub Release
 for each version uses its section of this file as the release notes.
 
+## [4.12.0] - 2027-01-02
+
+The third part of Niko's Cam 5.0, as a test version: warm light keeps its colour, a darker and more natural Night, cleaner zoomed edges and less colour speckle.
+
+### Photos
+- **Warm light stays warm.** On the RAW route, a lamp-lit photo now blends the phone's two colour calibrations, lamp and daylight, by how warm the light is, the way Android's own RAW files are read. Skin and wood under a lamp look as they should. Daylight photos keep the colour they had.
+- **A darker, more natural Night.** Night brightens only as much as the darkness calls for (nothing in a fairly lit room, up to 4x in the dark instead of 5x). Blacks stay near black, and lamps and windows are brightened far less than the shadows, so a night photo still looks like night.
+- **One final sharpen for zoomed shots.** The normal and the zoom sharpening now run as one pass with a guard that stops bright rims and dark halos along edges.
+- **Less colour speckle.** Colour noise is cleaned on every route, Night and single shots too, before any shadow or face lift can brighten it.
+
+### Behind the scenes
+- A RAW photo's record says when the lamp and daylight colours were blended and for what light ("dng3100K"). A zoomed photo's record says "sharpen once, halo guard".
+
+### What to check
+- A room lit by a warm lamp, RAW route (1x): skin and wood should look warm and natural, not grey or green.
+- Night in a dark room and on a dark street: darker than 4.11.0, with black blacks and lamps that are not blown out.
+- A zoomed shot of text or a building edge at 3x: crisp, without a white outline.
+- A dim photo with a plain dark area: fewer coloured speckles.
+
+### Known issues
+- Built and checked with the automatic tests only, not yet on a phone.
+- This is a test version on the way to 5.0. Colour matched to the stock camera and bright bulbs at 3x come once there are test shots to measure.
+
 ## [4.11.0] - 2027-01-02
 
 The second part of Niko's Cam 5.0, as a test version: no pure-black shadows, more light for dim zoom, and moving faces that stay sharp.
