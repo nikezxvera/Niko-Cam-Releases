@@ -3,6 +3,26 @@
 All notable changes to Niko's Cam are listed here, newest first. The GitHub Release
 for each version uses its section of this file as the release notes.
 
+## [4.13.1] - 2027-01-02
+
+A fix for 4.13.0: zoomed shots now really use the RAW pipeline.
+
+### Photos
+- **Zoomed shots get RAW frames.** 4.13.0 planned the RAW route at every zoom, but it still asked the camera for RAW frames only at exactly 1x, so zoomed shots fell back to the old zoom route. Now the back camera asks for RAW at every zoom.
+- **0.5x uses the ultra-wide's own RAW.** The preview may pause for a moment as you zoom past 1x while the camera switches its RAW stream.
+
+### Behind the scenes
+- When a planned RAW photo can't happen, its record now says why ("raw planned, not asked (...)", "camera sent no raw frames" or "a frame went missing"), instead of falling back quietly.
+
+### What to check
+- The WD-40 label at 4x and 5x beside the stock camera: the record should say "route raw", with "detail x..." in it.
+- 0.5x and 2x in a dim room and in bright light: "route raw" in the record.
+- Zooming past 1x and back: the preview should only pause briefly.
+
+### Known issues
+- Built and checked with the automatic tests only, not yet on a phone.
+- Android still chooses which lens takes a zoomed shot. If the camera's picture and the RAW don't line up, the record says "off match" and the shot keeps the older route.
+
 ## [4.13.0] - 2027-01-02
 
 The zoom fix and the first part of Niko's Cam 5.0 stage 4, as a test version: every zoom level now gets the same photo pipeline as 1x.
