@@ -3,6 +3,30 @@
 All notable changes to Niko's Cam are listed here, newest first. The GitHub Release
 for each version uses its section of this file as the release notes.
 
+## [4.11.0] - 2027-01-02
+
+The second part of Niko's Cam 5.0, as a test version: no pure-black shadows, more light for dim zoom, and moving faces that stay sharp.
+
+### Photos
+- **No pure-black shadows on any route.** Shadows still go dark, but at most about 1 pixel in 1,000 turns pure black, as on the stock camera. The darkest shades are lifted a touch with a soft curve, so a near-black gradient stays a gradient. Filters keep their own blacks.
+- **More light for dim zoom.** Zoomed in a dim room, or when the phone hands a 5x shot to the main lens because the 5x lens is too dark, the camera takes 8 frames instead of 5. On the main lens each frame can be up to twice as long, still within the shake limit.
+- **Moving faces stay sharp.** A burst is now built around the frame with the sharpest face, and frames where the face is blurred are left out, so a face that moves no longer comes out doubled.
+
+### Behind the scenes
+- Each photo's record now says how much of it was pure black and which route it took ("black 0.42% -> 0.00% (fuse)"), which lens took a zoomed shot ("main lens for the telephoto"), and each frame's face sharpness in a burst.
+
+### What to check
+- A dark desk or room at 1x: the shadows should be dark but not solid black patches.
+- A dim room at 5x: the photo should be cleaner than 4.10.0. The photo details say which lens took it.
+- A person moving a little at 2x: the face should be sharp, not doubled.
+- The same three shots on the stock camera, to compare.
+- Share the full log after a few shots: look for the "black" and "sharp ... face" lines.
+
+### Known issues
+- Built and checked with the automatic tests only, not yet on a phone.
+- This is a test version on the way to 5.0. Android gives apps no way to keep the 5x lens on, so in the dark the phone may still switch to the main lens; the extra and longer frames make up for it.
+- Bright bulbs at 3x come in a later stage.
+
 ## [4.10.0] - 2027-01-02
 
 The first part of Niko's Cam 5.0, as a test version: the viewfinder keeps moving while a photo is taken, the zoom number rolls, and holding the shutter records a video.
