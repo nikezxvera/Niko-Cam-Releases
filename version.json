@@ -1,0 +1,7 @@
+{
+  "versionCode": 132,
+  "versionName": "4.11.0",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "601da953f98a9711e78b2af1e94a700def793dc327bf7474c32c6ec2013b223e",
+  "notes": "Test version on the way to 5.0: no pure-black shadows, more light for dim zoom, and moving faces stay sharp."
+}
