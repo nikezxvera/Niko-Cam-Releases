@@ -3,6 +3,32 @@
 All notable changes to Niko's Cam are listed here, newest first. The GitHub Release
 for each version uses its section of this file as the release notes.
 
+## [4.13.0] - 2027-01-02
+
+The zoom fix and the first part of Niko's Cam 5.0 stage 4, as a test version: every zoom level now gets the same photo pipeline as 1x.
+
+### Photos
+- **One pipeline for every zoom.** From 0.5x to 10x, a zoomed photo is made the way a 1x photo is: from the sensor's RAW frames of whichever lens the phone is using, merged, with the same colour, tone and noise cleaning. Before, zoomed shots were the camera's finished pictures enlarged and sharpened twice, which made them grainy with bright outlines around text.
+- **Fine zoom detail without halos.** The RAW is cropped to the zoom, and the fine detail it cannot hold is taken from the camera's own zoom picture of the same moment, lined up piece by piece and kept inside that picture's own light and dark levels. Where the two pictures do not match (something moved), the RAW is kept as it is.
+- **One lighter sharpen, sized to the enlargement.** Pictures that still take the older route get one lighter sharpen that works at the size the detail really has, so it no longer sharpens grain.
+- **The same noise cleaning at every zoom.** Zoomed shots no longer ask the camera for its lightest noise cleaning.
+- **Bright scenes take the RAW route too**, when almost nothing in the view is blown white, at every zoom.
+- **Smoother colour in RAW photos** from the sensor's own noise readings, and **calmer purple and green fringes** along bright edges.
+
+### Behind the scenes
+- A zoomed RAW photo's record says how much it was enlarged and how many pieces took the camera's detail ("detail x4.1 12/16"), and "zoom sharpen none (raw detail)".
+
+### What to check
+- The same WD-40 label at 4x beside the stock camera: finer text, less grain, no white outlines, neutral silver.
+- 0.5x, 2x, 5x and 10x in bright light and in a dim room: each should look like the same camera as 1x.
+- A bright 1x photo: same look as before, a little cleaner.
+
+### Known issues
+- Built and checked with the automatic tests only, not yet on a phone.
+- Android still chooses which lens takes a zoomed shot; Niko's Cam can't keep the 5x lens on in dim light.
+- White balance is still the camera's own; colour matched to the stock camera comes once there are test shots to measure.
+- Zoomed RAW photos take a little longer to finish.
+
 ## [4.12.0] - 2027-01-02
 
 The third part of Niko's Cam 5.0, as a test version: warm light keeps its colour, a darker and more natural Night, cleaner zoomed edges and less colour speckle.
