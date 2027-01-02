@@ -1,0 +1,7 @@
+{
+  "versionCode": 136,
+  "versionName": "4.13.1",
+  "apkUrl": "https://raw.githubusercontent.com/VK-VfX/Niko-Cam-Releases/never-spiral-apk-builds/niko-cam-release.apk",
+  "sha256": "6ee3380268306ff899bdaedad26092bb48e1516281aa0f6a26bf13e56062f1a2",
+  "notes": "Niko's Cam 4.13.1: zoomed shots now really use the RAW pipeline at every zoom"
+}
